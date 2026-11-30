@@ -7,6 +7,61 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.0.0</title>
+            <sparkle:version>4.0.0</sparkle:version>
+            <pubDate>Mon, 30 Nov 2026 06:32:22 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.0.0</h2>
+                <p>Connects more sessions directly instead of through the relay, comes to Sway and Hyprland, lets a friend join your game with just a controller, and gives the Remio Host window a calmer, clearer look.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.0.0-linux/Remio-Host-4.0.0-linux-x86_64.AppImage"
+                sparkle:version="4.0.0"
+                sparkle:os="linux"
+                sparkle:arch="x86_64"
+                sparkle:edSignature="/6fJUDMQrdkrhsk1trEPI8pmOlF6ztgYur8cOBjjhghPnz1kV2OaTDz1gbypa5Y8AEKeA3vfevOfRiKmtWuNCg=="
+                length="55192056"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.0.0 (aarch64)</title>
+            <sparkle:version>4.0.0</sparkle:version>
+            <pubDate>Mon, 30 Nov 2026 06:32:22 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.0.0</h2>
+                <p>Connects more sessions directly instead of through the relay, comes to Sway and Hyprland, lets a friend join your game with just a controller, and gives the Remio Host window a calmer, clearer look.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.0.0-linux/Remio-Host-4.0.0-linux-aarch64.AppImage"
+                sparkle:version="4.0.0"
+                sparkle:os="linux"
+                sparkle:arch="aarch64"
+                sparkle:edSignature="hwq9yLjkdWQdaZXsrzA8K5axCCdrmJTmp7EM2GT8+d/NCpmW+reXcvD7RnzuoTLOeaXDJZ2d4gMzbq3bY9bkDA=="
+                length="72415752"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.0.0 (armhf)</title>
+            <sparkle:version>4.0.0</sparkle:version>
+            <pubDate>Mon, 30 Nov 2026 06:32:22 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.0.0</h2>
+                <p>Connects more sessions directly instead of through the relay, comes to Sway and Hyprland, lets a friend join your game with just a controller, and gives the Remio Host window a calmer, clearer look.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.0.0-linux/Remio-Host-4.0.0-linux-armhf.AppImage"
+                sparkle:version="4.0.0"
+                sparkle:os="linux"
+                sparkle:arch="armhf"
+                sparkle:edSignature="d4MASNBrQXRPpAMAzWyyWgXUkFOSnsmB8SJYB1RpMKbu/5q0iEV7XD/iizSh7tTJs6hhaicU0NdsljFK7ZRmCA=="
+                length="72514948"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 3.8.6</title>
             <sparkle:version>3.8.6</sparkle:version>
             <pubDate>Sun, 22 Nov 2026 13:37:05 +0000</pubDate>
