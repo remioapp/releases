@@ -4,6 +4,32 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.0.1</title>
+            <sparkle:version>2611300844</sparkle:version>
+            <sparkle:shortVersionString>4.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.0.1</h2>
+                <p>Your device now knows when the Mac goes to sleep, and a MacBook keeps the brightness you chose after a session.</p>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed sessions that froze without a word when the Mac went to sleep. Your device now says the Mac went to sleep and offers to reconnect, and connecting to a Mac that is asleep no longer waits on it first.</li>
+                <li>Fixed a MacBook turned down very low coming back from a session at a much brighter level. It now returns to the brightness you had.</li>
+                <li>Fixed a MacBook&#x27;s own screen sometimes staying dark, or its brightness keys not working, after a session.</li>
+                <li>Fixed a macOS notice saying Remio Host pasted from another app appearing on the Mac&#x27;s screen every time a device connected.</li>
+                <li>Fixed a Meta Quest headset showing up in Remio Host&#x27;s device list as a phone. It now shows as a Meta Quest with its own icon.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Mon, 30 Nov 2026 08:50:27 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.0.1/Remio-Host-4.0.1-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="dCOpl/2hYej4SL2D8xx/zYToItpflxCdPeljrYJdjDnwRqB2pTb9eICJNl+NxuUNuR5TyX+yp8FeP2qoZUSSBQ=="
+                length="30439241"
+            />
+        </item>
+        <item>
             <title>Version 4.0.0</title>
             <sparkle:version>2611281429</sparkle:version>
             <sparkle:shortVersionString>4.0.0</sparkle:shortVersionString>
