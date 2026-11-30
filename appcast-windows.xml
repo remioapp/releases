@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.0.3</title>
+            <sparkle:version>4.0.3</sparkle:version>
+            <sparkle:shortVersionString>4.0.3</sparkle:shortVersionString>
+            <pubDate>Mon, 30 Nov 2026 07:44:35 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Host 4.0.3</h2>
+                <p>This update lets you hold keys in games from your phone or tablet's keyboard, opens Remio Host with one click on its tray icon, reconnects by itself after a silent network drop, and fixes several crashes.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.0.3-win/Remio-Host-Windows-x64-Setup.exe"
+                sparkle:version="4.0.3"
+                sparkle:shortVersionString="4.0.3"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS"
+                sparkle:edSignature="MrxIzkAJpG3u1247c05UGYQE4vKUPTxewLvqUxUM1tPxB8lwF21SyoYGHYLAMiDVd7Fw0F0eHV1kKVblI2IzCA=="
+                length="34958752"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.0.2</title>
             <sparkle:version>4.0.2</sparkle:version>
             <sparkle:shortVersionString>4.0.2</sparkle:shortVersionString>
