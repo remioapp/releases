@@ -4,6 +4,50 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.1.0</title>
+            <sparkle:version>2612052109</sparkle:version>
+            <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.1.0</h2>
+                <p>Remio Host 4.1 makes your Mac fully at home in Remio Workspace, welcomes the new Remio Keyboard, and lets other devices watch a session beside you.</p>
+                <h3>✨ New Features</h3>
+                <ul>
+                <li><b>Remio Workspace</b> - Your Mac is now fully supported in Remio Workspace: open it next to your other computers on one iPhone or iPad and move between them with the same pointer. Hold a drag to carry files from any of this Mac's screens to another computer, or drop files onto it, and they arrive with their own names. Remio Workspace comes with Remio Pro and needs the latest Remio app.</li>
+                <li><b>Remio Keyboard</b> - Type on your Mac with the Remio Keyboard, part of Remio Pro in the latest Remio app for iPhone, iPad and Android. It has the keys your Mac needs: ⌃ ⌥ ⌘, esc, tab, fn and the arrows, your shortcuts in a row above the letters, and your Mac's apps a tap away. On an iPad held sideways it is a whole laptop keyboard with media keys. Pick it in the session's Settings › Keyboard.</li>
+                <li><b>Let others watch a session</b> - While a device controls your Mac, turn on <b>Let others join</b> under <b>People in this session</b>, and other devices paired with this Mac can join to watch from the latest Remio app. Remio Host lists everyone in the session and for how long, and can disconnect each one. Stop sharing, or pressing Esc twice, ends the session for everyone, and when the device in control leaves, the session carries on for the others.</li>
+                <li><b>Display scale 125, 150 and 175 %</b> - The Remio app for Windows can now show your Mac at 125, 150 or 175 % as well as 100 and 200 %, so text is just the size you want.</li>
+                </ul>
+                <h3>⚙️ Improvements</h3>
+                <ul>
+                <li><b>Smoother video on networks that limit bursts</b> - On some mobile and home connections video no longer gets stuck at a low quality; it now climbs to what the connection can carry.</li>
+                <li><b>Pair another device, first in line</b> - While a device is connected, <b>Pair another device</b> now sits at the top of the session panel instead of below the device card.</li>
+                </ul>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed the Apple menu, app menus and Dock menus opening on a screen you could not see during a session, on a Mac whose main screen was a virtual screen made by another app. They now open on the screen your device shows.</li>
+                <li>Fixed a virtual screen made by another app moving to the edge of your arrangement after a session. It now goes back where it was.</li>
+                <li>Fixed a MacBook's screens coming back in a different arrangement after a session that started with the lid closed. They now return to where you had them.</li>
+                <li>Fixed <b>Blank screen</b> leaving the screen you were viewing lit on the Mac, and doing nothing at all on a Mac with one screen. Every screen in your session now goes dark, and each gets its own colours back afterwards.</li>
+                <li>Fixed "Your computer couldn't produce a picture" in Remio Workspace when your Mac's session screen was rebuilt beside its extra screens.</li>
+                <li>Fixed sessions at a very large size, such as from a 5K iMac, running at only a few frames per second. Remio Host now picks a size your Mac encodes smoothly.</li>
+                <li>Fixed a "Remio Host quit unexpectedly" notice staying on the Mac's screen after Remio Host restarted itself, where every later session could see it.</li>
+                <li>Fixed Remio Host carrying on sending video for many minutes to a device that had dropped off the network without a word. It now notices within seconds.</li>
+                <li>Fixed a device sometimes waiting about 20 seconds to connect when your Mac's link to Remio dropped at that moment. It now connects as soon as the link is back.</li>
+                <li>Fixed Remio Host closing by itself while it prepared an update.</li>
+                <li>Fixed the Remio Host window briefly showing "RETRY 0/0" while it waited for a screen.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sat, 05 Dec 2026 21:28:19 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.0/Remio-Host-4.1.0-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="3/wHOx3byGyiNctolerurYx72WNlobDkTdzzEtHFJnM4jsAbFgQYL2iDxBXODu/Z0hNkOa3niO0fWRBRmr/tCw=="
+                length="30695209"
+            />
+        </item>
+        <item>
             <title>Version 4.0.1</title>
             <sparkle:version>2611300844</sparkle:version>
             <sparkle:shortVersionString>4.0.1</sparkle:shortVersionString>
