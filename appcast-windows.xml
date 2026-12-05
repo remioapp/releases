@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.1.0</title>
+            <sparkle:version>4.1.0</sparkle:version>
+            <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
+            <pubDate>Sat, 05 Dec 2026 22:32:18 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Host 4.1.0</h2>
+                <p>Remio Host 4.1 makes your Windows PC fully at home in Remio Workspace, welcomes the new Remio Keyboard, and lets several people share one session.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.0-win/Remio-Host-Windows-x64-Setup.exe"
+                sparkle:version="4.1.0"
+                sparkle:shortVersionString="4.1.0"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS"
+                sparkle:edSignature="fXIXwc8gXXK5JNiVFacWC3rBkT9Xxq8JGxCDtO2mxgGnAQlxZ1DpovDckFZk1rwsBB8HXinQvPOgOmHoHjcrAw=="
+                length="35091464"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.0.4</title>
             <sparkle:version>4.0.4</sparkle:version>
             <sparkle:shortVersionString>4.0.4</sparkle:shortVersionString>
