@@ -54,18 +54,17 @@
   <img src=".github/media/gallery.webp" width="880" alt="Remio on iPhone, on iPad with the Control Board, and with a touch gamepad">
 </p>
 
-## 🆕 New in Remio 3.6
+## 🆕 New in Remio 4.1
 
 | Feature | What you get |
 |---|---|
-| 🤝 **Invite someone to help** | Share a code or a link and choose what the person can do (control, clipboard, files, sound) and for how long (1, 8 or 24 hours). Nobody gets in until you say yes on the computer, you can revoke the invitation at any time, and a guest never becomes a paired device. |
-| 🔑 **Join with a code** | On iPhone, iPad, Mac, Windows, Android and Apple TV: choose Join with a code on the Pair screen, or open the invitation link. Nothing is saved or paired on your device. |
-| 📶 **Steadier when the network wobbles** | A session waits and picks up again when the network comes back instead of ending. |
-| 🖱️ **A mouse on an iPhone clicks where you point** | The session switches to Direct Touch while a mouse is connected and goes back to Trackpad when it goes. |
-| 📳 **Feel every tap on Android** | Light vibration as you tap, with a Haptic feedback switch in Settings. |
-| 🪪 **Cards that say what's wrong** | A computer that stopped sharing reads Sharing is off, and one whose Remio Host is too old reads Needs a Remio update. |
+| 🧩 **Remio Workspace** | Open several computers side by side on one iPhone or iPad and move between them with one pointer. Up to four screens at once: four computers, or more displays of fewer computers. Save the computers and how they sit as a workspace, and reopen it from Home. |
+| 🙋 **Join and ask for control** | Join a session someone opened to others on their computer, watch beside them, and tap Ask for control when you need it. |
+| 🖱️ **A mouse on iPhone, no AssistiveTouch** | Use a mouse or trackpad with your iPhone without AssistiveTouch: move the pointer, left, right and middle click, drag and scroll. |
+| 📲 **Sessions turn to landscape** | On iPhone, a session opens sideways, even with the rotation lock on. |
+| 🔍 **125, 150 and 175 %** | Resolution offers 125, 150 and 175 % between Standard and HiDPI on computers that support them. |
 
-Earlier this year: a phone, tablet or another computer as a second display at home or away (3.2, 3.4) · one-tap pairing for every computer and connecting on your own network without internet (3.5) · Game mode, buttons of your own on the Control Board and up to 240 fps on the Mac and Windows apps (3.4) · each screen in its own window (3.3).
+Earlier this year: invite a friend to play with just a controller on your Windows or Linux computer, and Remio Pro monthly, yearly or once (4.0) · invite someone to help with a code or a link (3.6) · a phone, tablet or another computer as a second display at home or away (3.2, 3.4) · one-tap pairing for every computer and connecting on your own network without internet (3.5) · Game mode, buttons of your own on the Control Board and up to 240 fps on the Mac and Windows apps (3.4) · each screen in its own window (3.3).
 
 <sub>Every release note, for every app: <a href="https://remio.net/changelog">remio.net/changelog</a>.</sub>
 
