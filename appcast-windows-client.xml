@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.1.1</title>
+            <sparkle:version>4.1.1</sparkle:version>
+            <sparkle:shortVersionString>4.1.1</sparkle:shortVersionString>
+            <pubDate>Mon, 07 Dec 2026 16:17:04 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Client 4.1.1</h2>
+                <p>Readable layouts, smaller Workspace windows, fewer Pro reminders, Vietnamese typing and a full session bar in Remio Workspace, plus click and link fixes</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.1-win/Remio-Client-4.1.1-win-x64-Setup.exe"
+                sparkle:version="4.1.1"
+                sparkle:shortVersionString="4.1.1"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS /RELAUNCH"
+                sparkle:edSignature="BtlqYqPfTJx7jsYBvznsxbHIOCF9+VTjDWHjehNeGkbLoShFMqIknES2ANy5AoYlZccvWlYij29yDuoHmuMtCg=="
+                length="30994600"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.1.0</title>
             <sparkle:version>4.1.0</sparkle:version>
             <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
