@@ -4,6 +4,32 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.1.1</title>
+            <sparkle:version>2612070955</sparkle:version>
+            <sparkle:shortVersionString>4.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.1.1</h2>
+                <h3>⚙️ Improvements</h3>
+                <ul>
+                <li><strong>Updates with the lid closed</strong> - From this version on, a MacBook with its lid closed stays awake while Remio Host installs an update, so your device gets the picture back right after.</li>
+                </ul>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed the Apple menu, app menus and the Dock still opening on a screen you could not see during a session on some Macs, such as a Mac mini using a virtual screen app or a display adapter. They now open on the screen your device shows.</li>
+                <li>Fixed a Mac waking up again a second after you chose <strong>Sleep</strong> from the Apple menu during a session, or while the Remio app was open on the same Mac. It now stays asleep until you wake it.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Mon, 07 Dec 2026 10:06:33 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.1/Remio-Host-4.1.1-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="MDiG77Krc/XPluib5lKxOdVs+9OrObTwUKjwQsJ9X46OGqYmD0ooYuwZCqc9fDv89N45hKSG9pkmwVQUby4qDw=="
+                length="30697900"
+            />
+        </item>
+        <item>
             <title>Version 4.1.0</title>
             <sparkle:version>2612052109</sparkle:version>
             <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
