@@ -4,6 +4,47 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.1.2</title>
+            <sparkle:version>2612090659</sparkle:version>
+            <sparkle:shortVersionString>4.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.1.2</h2>
+                <p>Remio Host 4.1.2 gives everyone in a session their own game controller, lets you choose what each person can do, and answers your devices right away again.</p>
+                <h3>✨ New Features</h3>
+                <ul>
+                <li><strong>A game controller for everyone</strong> - When other devices join a session on this Mac, each person can now play with their own game controller, and your Mac sees one controller per person.</li>
+                <li><strong>Choose what each person can do</strong> - Under <strong>People in this session</strong>, every person who joined has their own switches: <strong>Control with mouse and keyboard</strong> and <strong>Play with a game controller</strong>. Turn one on or off at any time, and Remio Host shows who has control right now.</li>
+                </ul>
+                <h3>⚙️ Improvements</h3>
+                <ul>
+                <li><strong>A picture on more phones</strong> - Phones that can only play video up to Full HD, such as some Android phones, now get a picture from a Mac with a larger screen.</li>
+                <li><strong>Sharp in a small window</strong> - In a small window or a Remio Workspace pane of the Remio app for Mac, this Mac's screen now looks sharp at the right size instead of large and blurry.</li>
+                <li><strong>The pointer on Apple Vision Pro</strong> - With a mouse paired to Apple Vision Pro, you see only Remio's pointer on this Mac's screens, never two.</li>
+                <li><strong>Fits a narrow window</strong> - The Connect page of Remio Host now reads well when its window is narrow.</li>
+                </ul>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed a device taking about 30 seconds to connect to some Macs with Remio Camera set up. It connects right away again.</li>
+                <li>Fixed a Mac showing as online but letting no device in after you switched to another macOS user account, until Remio Host was restarted. A session in progress no longer freezes when you switch.</li>
+                <li>Fixed pressing Esc, or B or Menu on a game controller, sometimes ending the session on Macs that run a keyboard remapping app.</li>
+                <li>Fixed the menus and the Dock staying on an external monitor you could not see during a session on some MacBooks. They now open on the screen your device shows.</li>
+                <li>Fixed a MacBook with its lid closed showing no picture after Remio Host updated itself, until the lid was opened.</li>
+                <li>Fixed the Mac's screen staying dim, with the brightness keys not working, for a while after a session on some MacBooks. The brightness now comes back within a few seconds.</li>
+                <li>Fixed a request to take control staying up for 30 seconds after the person who asked had left the session.</li>
+                <li>Fixed the "update available" message showing again and again on Macs that cannot install updates by themselves. It now shows once a day for each new version.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Wed, 09 Dec 2026 07:11:22 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.2/Remio-Host-4.1.2-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="srL6MdDCVVjrv3uPPlNpm+r/QJo1NXdchXrGSq3x7VW90s1O3xCHr3sUbCDl88gCIEItDut+6zWjqQJoJHA5Bg=="
+                length="30775397"
+            />
+        </item>
+        <item>
             <title>Version 4.1.1</title>
             <sparkle:version>2612070955</sparkle:version>
             <sparkle:shortVersionString>4.1.1</sparkle:shortVersionString>
