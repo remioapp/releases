@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.1.7</title>
+            <sparkle:version>4.1.7</sparkle:version>
+            <sparkle:shortVersionString>4.1.7</sparkle:shortVersionString>
+            <pubDate>Wed, 09 Dec 2026 13:52:25 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Client 4.1.7</h2>
+                <p>See who is in a session and ask for control, Connect in View only, and a steadier Remio Workspace.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.7-win/Remio-Client-4.1.7-win-x64-Setup.exe"
+                sparkle:version="4.1.7"
+                sparkle:shortVersionString="4.1.7"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS /RELAUNCH"
+                sparkle:edSignature="qRzImKx3jNAkW+LGlfOE70JRUczddPVpnpUBaA4GZZuJo3KLM7MAoeeziMZGcmT+WYgv1TDIRfkxjDqP67OHDw=="
+                length="30311048"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.1.5</title>
             <sparkle:version>4.1.5</sparkle:version>
             <sparkle:shortVersionString>4.1.5</sparkle:shortVersionString>
