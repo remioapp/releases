@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.1.6</title>
+            <sparkle:version>4.1.6</sparkle:version>
+            <sparkle:shortVersionString>4.1.6</sparkle:shortVersionString>
+            <pubDate>Wed, 09 Dec 2026 00:41:32 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Host 4.1.6</h2>
+                <p>Everyone in a shared session now sees who is there, and you choose what each person may do.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.6-win/Remio-Host-Windows-x64-Setup.exe"
+                sparkle:version="4.1.6"
+                sparkle:shortVersionString="4.1.6"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS"
+                sparkle:edSignature="R3DFw8IgQmWFkHnute/CjX5a4UxSeSdAnybZALeIzuL1aY7zfSdsvqN7N/sJWu63lQL4PCbOJ0g783v15l3bBQ=="
+                length="35073264"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.1.0</title>
             <sparkle:version>4.1.0</sparkle:version>
             <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
