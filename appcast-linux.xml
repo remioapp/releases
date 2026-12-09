@@ -7,6 +7,61 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.1.3</title>
+            <sparkle:version>4.1.3</sparkle:version>
+            <pubDate>Wed, 09 Dec 2026 14:38:07 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.1.3</h2>
+                <p>Remio Host 4.1.3 can keep your computer reachable only from your own network, and keeps your clipboard as it was when you type from your device on KDE Plasma.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.3-linux/Remio-Host-4.1.3-linux-x86_64.AppImage"
+                sparkle:version="4.1.3"
+                sparkle:os="linux"
+                sparkle:arch="x86_64"
+                sparkle:edSignature="EpDyxTOhicoONPyU305sqwcClNhDUKL+/xYX22/rgCaIUZcukcDUNfL3jXWF4I07QAEwT5BWDU0QLl1ZS9pADw=="
+                length="54708728"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.1.3 (aarch64)</title>
+            <sparkle:version>4.1.3</sparkle:version>
+            <pubDate>Wed, 09 Dec 2026 14:38:07 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.1.3</h2>
+                <p>Remio Host 4.1.3 can keep your computer reachable only from your own network, and keeps your clipboard as it was when you type from your device on KDE Plasma.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.3-linux/Remio-Host-4.1.3-linux-aarch64.AppImage"
+                sparkle:version="4.1.3"
+                sparkle:os="linux"
+                sparkle:arch="aarch64"
+                sparkle:edSignature="ftjFQgln+ZiIw94JPqEtu1QGKG+CtgKDiDYs4dxSmeZYSGqB4bQ/j8zi1mV3TcpfMN+5n3A+ZPeXXMjyXisdBA=="
+                length="52414984"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.1.3 (armhf)</title>
+            <sparkle:version>4.1.3</sparkle:version>
+            <pubDate>Wed, 09 Dec 2026 14:38:07 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.1.3</h2>
+                <p>Remio Host 4.1.3 can keep your computer reachable only from your own network, and keeps your clipboard as it was when you type from your device on KDE Plasma.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.3-linux/Remio-Host-4.1.3-linux-armhf.AppImage"
+                sparkle:version="4.1.3"
+                sparkle:os="linux"
+                sparkle:arch="armhf"
+                sparkle:edSignature="mHbPH6x8S02s4iHs4R5+OZxJfbggVUOWxMaZGtIo7uh4z53S1PaOVRuT3SjSUkxa8bC6YJgF400AnKSY1TdzAA=="
+                length="49352068"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.1.2</title>
             <sparkle:version>4.1.2</sparkle:version>
             <pubDate>Wed, 09 Dec 2026 00:47:14 +0000</pubDate>
