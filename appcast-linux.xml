@@ -7,6 +7,61 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.1.2</title>
+            <sparkle:version>4.1.2</sparkle:version>
+            <pubDate>Wed, 09 Dec 2026 00:47:14 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.1.2</h2>
+                <p>Several people in one session, each with their own permissions and game controller, files carried across Remio Workspace, and fixes for first-time setup and screen sharing requests.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.2-linux/Remio-Host-4.1.2-linux-x86_64.AppImage"
+                sparkle:version="4.1.2"
+                sparkle:os="linux"
+                sparkle:arch="x86_64"
+                sparkle:edSignature="o1msUHqzfcNBIin2aRo0FYmW/b0PMiBPJ1lF5DMvUUA1FhHnSxJ+MFoHEtaCcYYcHt6HAESg69DWmt/Rz+WiAQ=="
+                length="55400952"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.1.2 (aarch64)</title>
+            <sparkle:version>4.1.2</sparkle:version>
+            <pubDate>Wed, 09 Dec 2026 00:47:14 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.1.2</h2>
+                <p>Several people in one session, each with their own permissions and game controller, files carried across Remio Workspace, and fixes for first-time setup and screen sharing requests.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.2-linux/Remio-Host-4.1.2-linux-aarch64.AppImage"
+                sparkle:version="4.1.2"
+                sparkle:os="linux"
+                sparkle:arch="aarch64"
+                sparkle:edSignature="CM2cX5UW7YRv5NYlsDtRcYmcyfvMuFu2ewnkurPuOZjyZ52reXe7yuNRAS/Pokcj751XpNWwXqKdotcGc/0tAw=="
+                length="72587784"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.1.2 (armhf)</title>
+            <sparkle:version>4.1.2</sparkle:version>
+            <pubDate>Wed, 09 Dec 2026 00:47:14 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.1.2</h2>
+                <p>Several people in one session, each with their own permissions and game controller, files carried across Remio Workspace, and fixes for first-time setup and screen sharing requests.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.2-linux/Remio-Host-4.1.2-linux-armhf.AppImage"
+                sparkle:version="4.1.2"
+                sparkle:os="linux"
+                sparkle:arch="armhf"
+                sparkle:edSignature="yFjHFGg3zhwGdk7qyy4zukM7dkludq4Ln5fpOvKh4QKMVaxC6XDbKYbdKC1ZCyv56Be/aoHuvxb6ELARuvg0Cg=="
+                length="72699268"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.0.0</title>
             <sparkle:version>4.0.0</sparkle:version>
             <pubDate>Mon, 30 Nov 2026 06:32:22 +0000</pubDate>
