@@ -4,6 +4,28 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.1.4</title>
+            <sparkle:version>2612091810</sparkle:version>
+            <sparkle:shortVersionString>4.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.1.4</h2>
+                <p>Remio Host 4.1.4 makes <strong>Only this network</strong> work fully from the moment your Mac starts. While it is on, devices need the latest Remio app to connect.</p>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed sessions over your network not counting as connected when Remio Host started with <strong>Only this network</strong> already on - the Mac's display could sleep during the session, Esc Esc did not end it, and the session card kept saying it was finding the best route.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Wed, 09 Dec 2026 18:24:26 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.4/Remio-Host-4.1.4-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="xLKblohiMveCoJpsgdjU6e4/aEOFm5666bUTKmQJ0W9hYG5zPIlnBjeN2CAgQfzZLZPNZeyeTjjoHazjMxIaBw=="
+                length="30814616"
+            />
+        </item>
+        <item>
             <title>Version 4.1.3</title>
             <sparkle:version>2612091715</sparkle:version>
             <sparkle:shortVersionString>4.1.3</sparkle:shortVersionString>
