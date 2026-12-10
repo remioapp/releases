@@ -4,6 +4,29 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.1.5</title>
+            <sparkle:version>2612110504</sparkle:version>
+            <sparkle:shortVersionString>4.1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.1.5</h2>
+                <p>Remio Host 4.1.5 brings your MacBook's screen back properly after a session.</p>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed a MacBook screen that could stay black or dim after a session or after opening the lid, with the brightness keys doing nothing until a restart - Remio Host now keeps trying until macOS gives the screen its brightness back, instead of giving up after the first try.</li>
+                <li>Fixed colours that could look wrong after the screen came back, until Night Shift was turned off and on again - Remio Host now does that for you.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 11 Dec 2026 05:21:29 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.5/Remio-Host-4.1.5-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="tvpbgapKKw6uDZlWnWwliPIxsAAMz0DElKObIsg6tCZh2Gp8ezib0rIHQAa5+Ag0nre3dMzhZvHMJszIMsYBBg=="
+                length="30821287"
+            />
+        </item>
+        <item>
             <title>Version 4.1.4</title>
             <sparkle:version>2612091810</sparkle:version>
             <sparkle:shortVersionString>4.1.4</sparkle:shortVersionString>
