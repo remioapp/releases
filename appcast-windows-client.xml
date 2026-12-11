@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.1.8</title>
+            <sparkle:version>4.1.8</sparkle:version>
+            <sparkle:shortVersionString>4.1.8</sparkle:shortVersionString>
+            <pubDate>Fri, 11 Dec 2026 06:07:55 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Client 4.1.8</h2>
+                <p>Print Screen reaches the computer you control, and tidy status labels in Your reports.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.8-win/Remio-Client-4.1.8-win-x64-Setup.exe"
+                sparkle:version="4.1.8"
+                sparkle:shortVersionString="4.1.8"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS /RELAUNCH"
+                sparkle:edSignature="05sdFcWHHzu5QKScZksWRKyTyQ+DXNsQ5zS/1hklpE+d9D1giJ6t9P20DS6eGjy2GUrSwegwm3YOwBo8A+OuAQ=="
+                length="31034688"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.1.7</title>
             <sparkle:version>4.1.7</sparkle:version>
             <sparkle:shortVersionString>4.1.7</sparkle:shortVersionString>
