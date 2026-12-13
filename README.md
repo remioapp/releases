@@ -101,6 +101,7 @@
 | 🙋 **Join and ask for control** | Join a session someone opened to others on their computer, watch beside them, and tap Ask for control when you need it. |
 | 🖱️ **A mouse on iPhone, no AssistiveTouch** | Use a mouse or trackpad with your iPhone without AssistiveTouch: move the pointer, left, right and middle click, drag and scroll. |
 | 📲 **Sessions turn to landscape** | On iPhone, a session opens sideways, even with the rotation lock on. |
+| 📷 **Your device as a PC's webcam** | On a Windows 11 PC with Remio Host 4.1.10, Remio Camera shows up in Teams, Zoom, Meet and every other app there: turn on the camera from the device you connect with, and the call sees you through it (Remio Pro). |
 | 🔍 **125, 150 and 175 %** | Resolution offers 125, 150 and 175 % between Standard and HiDPI on computers that support them. |
 
 <sub>Some features need the latest Remio Host on your computer.</sub>
@@ -121,6 +122,7 @@ Earlier: invite a friend to play with just a controller on your Windows or Linux
 | 🥽 **Apple Vision Pro** | Your computer in a window - move it where you like and drag a corner to resize · the Remio space puts every open display around you, in an arrangement made for the work |
 | 📱 **Built for iPhone Duo** | Fold it halfway and it's a mini laptop - your computer on top, the keyboard below the hinge |
 | 🔊 **Sound & clipboard** | Your computer's audio in sync with the picture · copy on one device, paste on the other - pictures too, with a Mac or Windows PC |
+| 🎙️ **Your device as the computer's mic and camera** | Remio Microphone and Remio Camera in every app on a Mac, Remio Camera on a Windows 11 PC - Zoom, Meet, Teams and FaceTime hear and see you through your iPhone, iPad, Android device or Mac (Remio Pro) |
 | 📁 **Files** | Send files straight to your computer - on a Mac, just drop them on the window |
 | 🌈 **HDR & 4:4:4** | HDR from a Mac with Apple silicon or a Windows PC to devices with an HDR screen · true 4:4:4 color for razor-sharp text on Mac and Windows |
 | 🙈 **Privacy at the desk** | Blank or lock the computer's screen while you work · Lock Remio with Face ID, Touch ID, your fingerprint or Windows Hello · View only · Picture in Picture · your session on the Lock Screen and in the Dynamic Island |
