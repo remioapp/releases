@@ -4,6 +4,49 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.0</title>
+            <sparkle:version>2612131735</sparkle:version>
+            <sparkle:shortVersionString>4.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.0</h2>
+                <p>Remio Host 4.2.0 turns an iPad into a drawing tablet for your Mac, lets you unlock your Mac with Face ID, and keeps your session when you switch macOS users.</p>
+                <h3>✨ New Features</h3>
+                <ul>
+                <li><strong>Apple Pencil as a real pen</strong> - Apple Pencil on an iPad now draws on your Mac as a pen, not a finger. Needs the latest Remio app on the iPad.</li>
+                <li><strong>Drawing tablet</strong> - Use an iPad as a drawing tablet for your Mac: draw on the iPad while you watch your Mac's own screen. It works over a USB cable or when both are on the same network, and Remio Host shows the iPad as a drawing tablet.</li>
+                <li><strong>Unlock with Face ID</strong> - Unlock your Mac from your iPhone or iPad with Face ID or Touch ID. Type your Mac's password once on the device to turn it on; the password stays on your Mac. Settings › Security lists the devices that can unlock it, and removes them.</li>
+                <li><strong>Real touch</strong> - On macOS 27.3 or later, an iPhone or iPad touches your Mac with several fingers at once, in Direct Touch. The Permissions page says whether touch is ready.</li>
+                <li><strong>Ask to join</strong> - A paired device can ask to join a session that isn't open to others. The question shows in the People card, with Allow and Not Now.</li>
+                <li><strong>Comments in a shared session</strong> - Everyone in a session can type a short line that shows on their pointer for the others. Needs the latest Remio app on each device.</li>
+                </ul>
+                <h3>⚙️ Improvements</h3>
+                <ul>
+                <li><strong>Switching macOS users keeps your session</strong> - Switching to another macOS user no longer ends the session: the device waits until your account is back, or moves to the other account if it is paired there.</li>
+                <li><strong>Windows that fit your second display</strong> - Windows that open on an iPad or iPhone used as a second display now fit it, and <strong>Bring windows here</strong> in the Remio app moves your open windows onto it.</li>
+                <li><strong>Keep awake with the lid closed tells you when it needs you</strong> - If macOS still waits for you to allow Remio Host in Login Items, the menu bar icon now shows a dot until you do, so your MacBook no longer sleeps with the lid closed by surprise.</li>
+                </ul>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed windows that stayed iPhone-sized after a session that locked the Mac when it ended - they now go back to their size and place when you unlock.</li>
+                <li>Fixed a device that could not control your Mac when macOS had turned off Accessibility for Remio Host while Settings still showed it on - the device now says remote control is off, and Remio Host shows how to turn it back on.</li>
+                <li>Fixed a MacBook's own screen that stayed on during a session and showed the device's screen - it now turns off for the session, as it should, unless Keep screen on is on.</li>
+                <li>Fixed typing your password at the lock screen or sign-in screen from your device on some Macs - the keys reached the Mac but the password field stayed empty. Remio Host now types through a keyboard your Mac sees as plugged in.</li>
+                <li>Fixed the desktop showing for a few seconds before the lock screen when <strong>Lock this Mac when the session ends</strong> is on - your Mac now locks before its screens come back.</li>
+                <li>Fixed wrong colours on a MacBook's screen after a daytime session when Night Shift runs on a schedule - the colours now come back whether Night Shift is on or off.</li>
+                <li>Fixed Remio Camera disappearing from Zoom and other apps after Remio Host updated itself - an update now leaves Remio Camera in place.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sun, 13 Dec 2026 17:52:06 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.0/Remio-Host-4.2.0-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="H57l1T9on+OGGwGsBNR8BHMfhZQOyf93YsUCv9awTyWrnwR6uXlv6nXvgR0lu6FnLLncNHMdQrgOjHeGWH4ZCA=="
+                length="31652725"
+            />
+        </item>
+        <item>
             <title>Version 4.1.6</title>
             <sparkle:version>2612120414</sparkle:version>
             <sparkle:shortVersionString>4.1.6</sparkle:shortVersionString>
