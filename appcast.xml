@@ -4,6 +4,28 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.2</title>
+            <sparkle:version>2612141148</sparkle:version>
+            <sparkle:shortVersionString>4.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.2</h2>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed Remio Camera missing from Zoom and other apps after Remio Host updated itself - macOS could keep it switched on but never start it, until the Mac restarted. Remio Host now tries to bring Remio Camera back by itself, with nobody at the Mac. If it can't, it says to restart the Mac instead of showing the camera as ready.</li>
+                <li>Fixed no picture on a closed MacBook right after Remio Host updated itself - With "Keep awake with the lid closed" on, the first connection after an update could show a black screen until the lid was opened. The MacBook now stays ready to show its screen through the update.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Mon, 14 Dec 2026 11:58:58 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.2/Remio-Host-4.2.2-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="tVdi6Z8IbYU2toQCKbkw8tMKDPa9JHrCZgyd7gshDiQfjXLCtCWxSttYJ3clJCds6jiRe8Egh4wgxqiPl15+CA=="
+                length="31666511"
+            />
+        </item>
+        <item>
             <title>Version 4.2.1</title>
             <sparkle:version>2612132111</sparkle:version>
             <sparkle:shortVersionString>4.2.1</sparkle:shortVersionString>
