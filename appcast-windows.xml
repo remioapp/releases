@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.2.0</title>
+            <sparkle:version>4.2.0</sparkle:version>
+            <sparkle:shortVersionString>4.2.0</sparkle:shortVersionString>
+            <pubDate>Mon, 14 Dec 2026 03:15:55 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Host 4.2.0</h2>
+                <p>Remio Host 4.2.0 keeps your session when you switch Windows accounts, puts Remio Camera back in the camera list, and gets the picture to people joining a shared session right away.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.0-win/Remio-Host-Windows-x64-Setup.exe"
+                sparkle:version="4.2.0"
+                sparkle:shortVersionString="4.2.0"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS"
+                sparkle:edSignature="icDG917w77JWEwkVAtfRJbhmw5Cj8+Ne5CWzmLgA4n/2/UAuAw3aYbuFWlwoV7kVpYwod8GxzCAIHKih9FuQCw=="
+                length="35522656"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.1.10</title>
             <sparkle:version>4.1.10</sparkle:version>
             <sparkle:shortVersionString>4.1.10</sparkle:shortVersionString>
