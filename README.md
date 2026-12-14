@@ -93,20 +93,22 @@
   <img src=".github/media/gallery.webp" width="880" alt="Remio on iPhone, an iPad as a second display, every display around you on Apple Vision Pro, and a game with a controller on iPhone">
 </p>
 
-## 🆕 New in Remio 4.1
+## 🆕 New in Remio 4.2
 
 | Feature | What you get |
 |---|---|
-| 🧩 **Remio Workspace** | Open several computers side by side on one iPhone or iPad and move between them with one pointer. Up to four screens at once: four computers, or more displays of fewer computers. Save the computers and how they sit as a workspace, and reopen it from Home. |
-| 🙋 **Join and ask for control** | Join a session someone opened to others on their computer, watch beside them, and tap Ask for control when you need it. |
-| 🖱️ **A mouse on iPhone, no AssistiveTouch** | Use a mouse or trackpad with your iPhone without AssistiveTouch: move the pointer, left, right and middle click, drag and scroll. |
-| 📲 **Sessions turn to landscape** | On iPhone, a session opens sideways, even with the rotation lock on. |
-| 📷 **Your device as a PC's webcam** | On a Windows 11 PC with Remio Host 4.1.10, Remio Camera shows up in Teams, Zoom, Meet and every other app there: turn on the camera from the device you connect with, and the call sees you through it (Remio Pro). |
-| 🔍 **125, 150 and 175 %** | Resolution offers 125, 150 and 175 % between Standard and HiDPI on computers that support them. |
+| ✏️ **Apple Pencil as a real pen** | On iPad, Apple Pencil draws on your computer as a pen: Double Tap or Squeeze switches to the eraser, your palm is ignored while you draw, and a two-finger tap undoes. |
+| 🎨 **Your iPad as a drawing tablet for your Mac** | Draw on the iPad while you watch the Mac's own screen, with a column of shortcut keys beside your hand, over a USB cable or the same network. |
+| 👥 **Shared sessions** | Up to four people in one session. Join beside someone or ask to join, see who has control, give it or take it back - every pointer carries a name. |
+| 🔁 **Switching users keeps your session** | Switch to another account on your Mac or Windows PC, or sign out, and your device follows the screen into the other account and keeps going. |
+| 🔓 **Unlock with Face ID** | Unlock your Mac from your iPhone or iPad with Face ID or Touch ID; the password stays on the computer. |
+| 👆 **Real touch on Mac** | Several fingers at once in Direct Touch, on a Mac with macOS 27.3 or later. |
+| 🎮 **Controller check** | Measure Controller checks for drift, worn sticks and triggers that do not reach the end. |
+| 🪟 **Windows that fit your second display** | Windows fit the second display you add, and Bring Windows Here in the Displays panel moves them to it. |
 
 <sub>Some features need the latest Remio Host on your computer.</sub>
 
-Earlier: invite a friend to play with just a controller on your Windows or Linux computer, and disconnect with Siri (4.0) · invite someone to help with a code or a link (3.6) · one-tap pairing and connecting on your own network without internet (3.5) · Game mode, buttons of your own on the Control Board and up to 240 fps on the Mac and Windows apps (3.4) · each screen in its own window (3.3) · a phone, tablet, Mac, Windows PC or Apple TV as a second display (3.2).
+Earlier: Remio Workspace - several computers side by side on one iPhone or iPad, a mouse on iPhone without AssistiveTouch, and your device as a Windows PC's webcam (4.1) · invite a friend to play with just a controller on your Windows or Linux computer, and disconnect with Siri (4.0) · invite someone to help with a code or a link (3.6) · one-tap pairing and connecting on your own network without internet (3.5) · Game mode, buttons of your own on the Control Board and up to 240 fps on the Mac and Windows apps (3.4) · each screen in its own window (3.3) · a phone, tablet, Mac, Windows PC or Apple TV as a second display (3.2).
 
 <sub>Every release note, for every app: <a href="https://remio.net/changelog">remio.net/changelog</a>.</sub>
 
