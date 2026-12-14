@@ -7,6 +7,61 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.1.5</title>
+            <sparkle:version>4.1.5</sparkle:version>
+            <pubDate>Mon, 14 Dec 2026 05:30:24 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.1.5</h2>
+                <p>Stops crashes on some Intel computers and on Raspberry Pi OS 32-bit, and gets more sessions off the relay.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.5-linux/Remio-Host-4.1.5-linux-x86_64.AppImage"
+                sparkle:version="4.1.5"
+                sparkle:os="linux"
+                sparkle:arch="x86_64"
+                sparkle:edSignature="UDEOYYGo4/w+NglM2apcHfPj4leWIn+4waM5mAP90F5Dbk0qmAqw5VOYBEshweUUwAEGL0G4hM91Lv1gcgwWDQ=="
+                length="55740920"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.1.5 (aarch64)</title>
+            <sparkle:version>4.1.5</sparkle:version>
+            <pubDate>Mon, 14 Dec 2026 05:30:24 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.1.5</h2>
+                <p>Stops crashes on some Intel computers and on Raspberry Pi OS 32-bit, and gets more sessions off the relay.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.5-linux/Remio-Host-4.1.5-linux-aarch64.AppImage"
+                sparkle:version="4.1.5"
+                sparkle:os="linux"
+                sparkle:arch="aarch64"
+                sparkle:edSignature="/NbAMQDIjODe49abxBJFCUle/qUzPqVc/uRfEFvuw6b1423/RswQo+M0QgHJAUJXU80L6L106RDucZr/oVtYDg=="
+                length="72927752"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.1.5 (armhf)</title>
+            <sparkle:version>4.1.5</sparkle:version>
+            <pubDate>Mon, 14 Dec 2026 05:30:24 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.1.5</h2>
+                <p>Stops crashes on some Intel computers and on Raspberry Pi OS 32-bit, and gets more sessions off the relay.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.1.5-linux/Remio-Host-4.1.5-linux-armhf.AppImage"
+                sparkle:version="4.1.5"
+                sparkle:os="linux"
+                sparkle:arch="armhf"
+                sparkle:edSignature="jlkLKZvjpTOeuzibvt6mvjpwDu7Ymxh6pEwFxOX/LSL0vzjKgt4B/SLwtbXUW392QCXliGDaly6ipN6HLJR9Bg=="
+                length="73411972"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.1.4</title>
             <sparkle:version>4.1.4</sparkle:version>
             <pubDate>Wed, 09 Dec 2026 17:34:15 +0000</pubDate>
