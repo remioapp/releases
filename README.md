@@ -97,8 +97,8 @@
 
 | Feature | What you get |
 |---|---|
-| ✏️ **Apple Pencil as a real pen** | On iPad, Apple Pencil draws on your computer as a pen: Double Tap or Squeeze switches to the eraser, your palm is ignored while you draw, and a two-finger tap undoes. |
-| 🎨 **Your iPad as a drawing tablet for your Mac** | Draw on the iPad while you watch the Mac's own screen, with a column of shortcut keys beside your hand, over a USB cable or the same network. |
+| ✏️ **Apple Pencil and S Pen as a real pen** | Apple Pencil on iPad, and S Pen or another pen on an Android phone, foldable or tablet (Remio for Android 4.2), draw on your computer as a pen: your palm is ignored while you draw and a two-finger tap undoes; on iPad, Double Tap or Squeeze switches to the eraser. |
+| 🎨 **Your iPad or Android device as a drawing tablet** | Draw on the iPad, or on an Android phone, foldable or tablet with a pen, while you watch the computer's own screen, with a column of shortcut keys beside your hand. An iPad works with a Mac (over a USB cable or the same network); an Android device works with a Mac or a Windows PC (on the same Wi-Fi). |
 | 👥 **Shared sessions** | Up to four people in one session. Join beside someone or ask to join, see who has control, give it or take it back - every pointer carries a name. |
 | 🔁 **Switching users keeps your session** | Switch to another account on your Mac or Windows PC, or sign out, and your device follows the screen into the other account and keeps going. |
 | 🔓 **Unlock with Face ID** | Unlock your Mac from your iPhone or iPad with Face ID or Touch ID; the password stays on the computer. |
@@ -116,7 +116,7 @@ Earlier: Remio Workspace - several computers side by side on one iPhone or iPad,
 
 | Area | What's there |
 |---|---|
-| 👆 **Touch that makes sense** | Trackpad mode or Direct Touch · tap, two-finger right-click, pinch, press-and-drag · three-finger swipes for desktops and Mission Control · Apple Pencil, keyboards, mice and trackpads just work |
+| 👆 **Touch that makes sense** | Trackpad mode or Direct Touch · tap, two-finger right-click, pinch, press-and-drag · three-finger swipes for desktops and Mission Control · Apple Pencil and S Pen draw as a pen · keyboards, mice and trackpads just work |
 | 🎛️ **The Control Board** | Keyboard, zoom, volume, files, apps, displays and settings on one board - drag anything to where your thumb lives, and add buttons of your own |
 | 🖥️ **A second display** | An iPhone, iPad, Android phone or tablet, Mac, Windows PC or Apple TV becomes an extra screen for a Mac, Windows PC or Linux computer. It extends the desktop instead of copying it, and the first one is free |
 | 🎮 **Games** | Game mode sets up a session for playing · on a Windows or Linux computer, up to four controllers show up as real Xbox 360 or DualShock 4 controllers, with rumble · on a Mac, up to four controllers show up as real DualShock 4 controllers, with rumble · up to 240 fps on the Mac and Windows apps |
