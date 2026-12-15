@@ -4,6 +4,28 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.3</title>
+            <sparkle:version>2612151913</sparkle:version>
+            <sparkle:shortVersionString>4.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.3</h2>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed a MacBook screen that stayed black when its lid opened after Remio Host updated itself with the lid closed - The screen could stay dark until the Mac was restarted. The MacBook screen now comes back within a couple of seconds of opening the lid.</li>
+                <li>Fixed Blank screen leaving some screens visible while the Mac is locked - On a Mac with more than one screen, only the main screen went dark and the others still showed what was on them. Every screen now goes dark.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Tue, 15 Dec 2026 21:24:15 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.3/Remio-Host-4.2.3-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="PED2sB9SZGCpHtS8fXPvWl1FEo4Ej9pJfKAicx4gKGL/Zkh+6H9H5zeusNka+UsZvOqflAJP249u/RSLR7LHAw=="
+                length="31665227"
+            />
+        </item>
+        <item>
             <title>Version 4.2.2</title>
             <sparkle:version>2612141148</sparkle:version>
             <sparkle:shortVersionString>4.2.2</sparkle:shortVersionString>
