@@ -4,6 +4,35 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.5</title>
+            <sparkle:version>2612162210</sparkle:version>
+            <sparkle:shortVersionString>4.2.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.5</h2>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed mouse and keyboard control that couldn&#x27;t be turned on in macOS 27.3 - macOS 27.3 replaced the switch with a list, and Grant did nothing. Grant now opens the right page, and Remio Host shows each step in the same words macOS uses, explains the warning macOS shows, and says what Remio never does with this access.</li>
+                <li>Fixed macOS 27.3 showing Remio Host as using your keyboard and mouse all the time - Remio Host now listens for the Esc key only while a device is connected, so nothing shows while your Mac is idle.</li>
+                <li>Fixed a long list of apps under Remio Host in macOS 27.3 after a session - When a session ends, Remio Host now touches only the apps whose windows macOS didn&#x27;t put back.</li>
+                <li>Fixed a Mac screen that stayed dark for about 30 seconds after the Remio app was force-quit on your device - Your Mac&#x27;s own screen now comes back after about 10 seconds.</li>
+                </ul>
+                <h3>⚙️ Improvements</h3>
+                <ul>
+                <li>Live wall removed - Computer cards no longer show this Mac&#x27;s screen live. Connect to see it.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Wed, 16 Dec 2026 23:04:45 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.5/Remio-Host-4.2.5-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="axlqSwgeQkXbqQVrhgoe/Ui43Rn9HejTScl6Q6VazkGyw1VQXrlBo7IlJHbmqCxdcdxuJmknlrOoqF7Bj97DDg=="
+                length="31630954"
+            />
+        </item>
+
+        <item>
             <title>Version 4.2.4</title>
             <sparkle:version>2612161838</sparkle:version>
             <sparkle:shortVersionString>4.2.4</sparkle:shortVersionString>
