@@ -4,6 +4,31 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.4</title>
+            <sparkle:version>2612161838</sparkle:version>
+            <sparkle:shortVersionString>4.2.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.4</h2>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed Real touch doing nothing on the Mac - With Real touch on, touches from an iPhone, iPad, Android or Windows device never reached the Mac. Tap, pinch, hold and drag now land where your finger is, from the first tap of a session.</li>
+                <li>Fixed a Mac that showed as online but stopped answering connections - It could happen on a MacBook left at the login screen with its lid closed. Remio Host now restarts itself at once and answers again.</li>
+                <li>Fixed a second display that ended with "can't add a display" - Pressing Stop on the Mac's screen-sharing indicator now ends the display cleanly: your device says the person at the computer stopped it, and you can start the display again right away. No more re-pairing a Mac that works.</li>
+                <li>Fixed Remio Camera stopping after an update - An update no longer replaces Remio Camera when nothing in it changed, and a camera left stuck by an earlier update now comes back on its own, without restarting the Mac.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Wed, 16 Dec 2026 19:54:49 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.4/Remio-Host-4.2.4-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="+i/L4zx9jFlKF41WAZOJDYqPmU3yoxP+LguRDPhOC1M5XDasrxdRrp4oR+Q4O4D/7NwxmiWR4lkkGE1gSv15Ag=="
+                length="31611430"
+            />
+        </item>
+
+        <item>
             <title>Version 4.2.3</title>
             <sparkle:version>2612151913</sparkle:version>
             <sparkle:shortVersionString>4.2.3</sparkle:shortVersionString>
