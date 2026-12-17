@@ -4,6 +4,42 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.6</title>
+            <sparkle:version>2612170723</sparkle:version>
+            <sparkle:shortVersionString>4.2.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.6</h2>
+                <h3>⚙️ Improvements</h3>
+                <ul>
+                <li>Watch your Mac while mouse and keyboard control is off - When Screen Recording is on but mouse and keyboard control isn&#x27;t yet, Remio Host now shares your screen anyway: your devices connect and see it, and say control isn&#x27;t on yet. Your Mac&#x27;s own screen stays on during that session.</li>
+                <li>Step-by-step help for mouse and keyboard control on macOS 27.3 - Grant now opens a small guide next to System Settings. It draws each of Apple&#x27;s screens, rings what to click, and follows along as you go. If &quot;Choose Apps&quot; was picked by mistake, it shows how to fix it.</li>
+                <li>Remio Host comes back when you&#x27;re done - After the last step in System Settings, the Remio Host window comes to the front by itself.</li>
+                <li>A heads-up when control is turned off - If mouse and keyboard control is off when Remio Host starts, a notification takes you straight to the fix.</li>
+                <li>A heads-up when your MacBook slept with the lid closed - If it slept because macOS still waits for you to allow Remio Host in Login Items, a notification says so when you open the lid, and one click opens the right page.</li>
+                <li>Shared sessions ride out a network drop - If the network of the person in control drops, everyone else keeps watching, and that person picks up where they left off when they&#x27;re back within 90 seconds.</li>
+                </ul>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed pen pressure in drawing apps - Apple Pencil on an iPad, or a pen on a Windows device, now draws light and heavy strokes in apps on your Mac, not every stroke at full pressure.</li>
+                <li>Fixed washed-out colours with HDR on a device that plays only H.264 - Those sessions now stay in standard colour and look right.</li>
+                <li>Fixed &quot;Connected, but no picture arrived&quot; for people watching a shared session on a weak connection - Their picture now comes right away.</li>
+                <li>Fixed Remio Host still saying everything was ready after a permission was turned off in System Settings - It now checks again when you come back to its window, and your devices see the change too.</li>
+                <li>Fixed Remio Host briefly treating Screen Recording as off while screens were being added or changed.</li>
+                <li>Fixed Remio Host that could stop responding while macOS&#x27;s question about letting it restart or sleep your Mac was left unanswered.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Thu, 17 Dec 2026 07:46:40 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.6/Remio-Host-4.2.6-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="4isDU0A6G7eMV8/5oucfBzQR+jBEcB7m6Qc354y+WtTrpgzD2KZwIxWgk+LxP3MwlhdHePon0H705YDeHMu7Bg=="
+                length="31863341"
+            />
+        </item>
+
+        <item>
             <title>Version 4.2.5</title>
             <sparkle:version>2612162210</sparkle:version>
             <sparkle:shortVersionString>4.2.5</sparkle:shortVersionString>
