@@ -16,7 +16,7 @@
             <description><![CDATA[
                 <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
                 <h2>Remio Host 4.2.4</h2>
-                <p>Shared sessions wait for the person in control; second display name and pointer fixes.</p>
+                <p>Remio Host 4.2.4 fixes the pointer and second displays when several devices use this PC.</p>
             ]]></description>
             <enclosure
                 url="https://github.com/remioapp/releases/releases/download/v4.2.4-win/Remio-Host-Windows-x64-Setup.exe"
