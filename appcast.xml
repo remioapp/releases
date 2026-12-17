@@ -4,6 +4,29 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.7</title>
+            <sparkle:version>2612171441</sparkle:version>
+            <sparkle:shortVersionString>4.2.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.7</h2>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed W, A, S, D not moving you in games like Minecraft from an iPad or iPhone keyboard - Holding a letter key now holds it on your Mac, so you keep walking for as long as you press, and the accent menu no longer pops up on your iPad.</li>
+                <li>Fixed capital letters in Windows App and other remote apps on your Mac - Holding Shift on your iPad or iPhone keyboard now keeps it held for every letter you type.</li>
+                <li>Fixed a shared session stalling when the person in control dropped off the network - The next person in the session takes over right away again.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Thu, 17 Dec 2026 07:54:32 GMT</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.7/Remio-Host-4.2.7-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="2F+hK7ns95mY9WBchZDbiQBNE7ptoNgIUP5QQ731sFWFDjB7+UNNc8hhEolwsTT/09BLA8NQ/cS+EAEp8MEeCg=="
+                length="31867114"
+            />
+        </item>
+        <item>
             <title>Version 4.2.6</title>
             <sparkle:version>2612170723</sparkle:version>
             <sparkle:shortVersionString>4.2.6</sparkle:shortVersionString>
