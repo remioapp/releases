@@ -4,6 +4,28 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.9</title>
+            <sparkle:version>2612182006</sparkle:version>
+            <sparkle:shortVersionString>4.2.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.9</h2>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed Real touch stopping after a few minutes on macOS 27.3 - Taps, drags and pinches from your iPhone or iPad now keep reaching your Mac for the whole session.</li>
+                <li>Fixed Real touch and Apple Pencil stopping after your Mac locked and unlocked during a session - They keep working once the Mac is unlocked, without reconnecting.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 18 Dec 2026 13:20:59 GMT</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.9/Remio-Host-4.2.9-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="KZjrErma3m3JrqiHgrxBaW3sUIXDYjt9H+1Hr5kLpN5qhFc0De43HfSYwT7jiYkkFP42aFtr0J8JP4lcvYATBg=="
+                length="31809105"
+            />
+        </item>
+        <item>
             <title>Version 4.2.8</title>
             <sparkle:version>2612180757</sparkle:version>
             <sparkle:shortVersionString>4.2.8</sparkle:shortVersionString>
