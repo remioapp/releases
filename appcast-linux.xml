@@ -7,6 +7,61 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.2.0</title>
+            <sparkle:version>4.2.0</sparkle:version>
+            <pubDate>Fri, 18 Dec 2026 22:04:07 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.2.0</h2>
+                <p>Unlock with Face ID from your iPhone or iPad, use your phone as the microphone and camera of your calls, keep your session when someone switches users, let devices ask to join, and bring your windows to a second display.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.0-linux/Remio-Host-4.2.0-linux-x86_64.AppImage"
+                sparkle:version="4.2.0"
+                sparkle:os="linux"
+                sparkle:arch="x86_64"
+                sparkle:edSignature="uY8diAARu3AO7hVJv0VEcgtf50iBLr8SlvTHbmciaxBqDJkFWn/eWUKSBntyX1ghahIcJ0rrIoKoNYkNQ9GlDQ=="
+                length="56228344"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.2.0 (aarch64)</title>
+            <sparkle:version>4.2.0</sparkle:version>
+            <pubDate>Fri, 18 Dec 2026 22:04:07 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.2.0</h2>
+                <p>Unlock with Face ID from your iPhone or iPad, use your phone as the microphone and camera of your calls, keep your session when someone switches users, let devices ask to join, and bring your windows to a second display.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.0-linux/Remio-Host-4.2.0-linux-aarch64.AppImage"
+                sparkle:version="4.2.0"
+                sparkle:os="linux"
+                sparkle:arch="aarch64"
+                sparkle:edSignature="5B7Lua/C1DujvEdsPRToXqfg249GH4WzHuIUfQLDIGA8ptH9mzhgzCTmsHKxfbKpnP6WyZ8z1Qlz0hKfkBTbDQ=="
+                length="73067016"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.2.0 (armhf)</title>
+            <sparkle:version>4.2.0</sparkle:version>
+            <pubDate>Fri, 18 Dec 2026 22:04:07 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.2.0</h2>
+                <p>Unlock with Face ID from your iPhone or iPad, use your phone as the microphone and camera of your calls, keep your session when someone switches users, let devices ask to join, and bring your windows to a second display.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.0-linux/Remio-Host-4.2.0-linux-armhf.AppImage"
+                sparkle:version="4.2.0"
+                sparkle:os="linux"
+                sparkle:arch="armhf"
+                sparkle:edSignature="F7R/bvRnHq3gPipQLmlQdu5CCnSge7FVaTpOGj+yb8vWlHd5JX6iaVCWt+7pgO+jRW1IT+egN0F6Wu5Pkh1VAw=="
+                length="73510276"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.1.5</title>
             <sparkle:version>4.1.5</sparkle:version>
             <pubDate>Mon, 14 Dec 2026 05:30:24 +0000</pubDate>
