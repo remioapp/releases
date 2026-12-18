@@ -4,6 +4,27 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.10</title>
+            <sparkle:version>2612190314</sparkle:version>
+            <sparkle:shortVersionString>4.2.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.10</h2>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed your voice cutting in and out on calls when your iPhone, iPad or another device is your Mac's microphone - Remio Microphone now holds your voice much more steadily on a MacBook that is busy, on battery, in Low Power Mode or running with its lid closed.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 18 Dec 2026 21:14:44 GMT</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.10/Remio-Host-4.2.10-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="rSQI9nNCXp7Rg19Ftqs8R41DaAN26MvLEQIiy6tpOGVZPGQutWCTVHtohzMX/fJDrJW46c80bGJ0Ax+VLSp8BQ=="
+                length="31808950"
+            />
+        </item>
+        <item>
             <title>Version 4.2.9</title>
             <sparkle:version>2612182006</sparkle:version>
             <sparkle:shortVersionString>4.2.9</sparkle:shortVersionString>
