@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.2.6</title>
+            <sparkle:version>4.2.6</sparkle:version>
+            <sparkle:shortVersionString>4.2.6</sparkle:shortVersionString>
+            <pubDate>Sat, 19 Dec 2026 08:20:19 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Host 4.2.6</h2>
+                <p>Remio Host 4.2.6 keeps your screen at its size when a second display joins or leaves.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.6-win/Remio-Host-Windows-x64-Setup.exe"
+                sparkle:version="4.2.6"
+                sparkle:shortVersionString="4.2.6"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS"
+                sparkle:edSignature="9SOth5ZUtucEhMwcE4OQnVOnhzz9li6AWFn6njrpvopAlW/9EAT6du6+GPjFCjGFpTxkUMmtT2Edb6UP7TojBA=="
+                length="35378520"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.2.5</title>
             <sparkle:version>4.2.5</sparkle:version>
             <sparkle:shortVersionString>4.2.5</sparkle:shortVersionString>
