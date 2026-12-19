@@ -4,6 +4,38 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.11</title>
+            <sparkle:version>2612200330</sparkle:version>
+            <sparkle:shortVersionString>4.2.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.11</h2>
+                <h3>⚙️ Improvements</h3>
+                <ul>
+                <li>Everyone keeps watching when the person in control drops out - If the device that started a shared session loses its connection, the people in the session keep seeing this Mac, and that device gets its session back when its connection returns within 90 seconds. If it does not come back, control passes to the person who has been in the session longest.</li>
+                <li>Get Remio in one scan - The QR code on the Get Remio card now opens the right store for the phone that scans it.</li>
+                <li>Remio says which device took over - When one of your devices takes over a session from another, and the two reach this computer different ways (one on your home network, one over the internet), the device that lost the session now sees the name of the one that took it.</li>
+                </ul>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed your Mac typing in capitals with Caps Lock off after someone controlled it with Caps Lock on - The keyboard at your Mac follows its own Caps Lock light again, and Remio Host sets a stuck one right when it starts.</li>
+                <li>Fixed the Screen sharing permission after a reset - Remio Host asks macOS again when you press Grant, instead of opening an empty Remote Desktop list with no way to add Remio Host, and the Permissions page no longer says your devices can watch while screen sharing is still off.</li>
+                <li>Fixed a device paired with the PIN, without signing in, that could not connect over your home network when the internet was down - After one connection while the internet works, it now connects on the same network without it.</li>
+                <li>Fixed a MacBook with its lid closed on a monitor switching to your device&#x27;s size now and then with Keep screen on - Remio Host wakes the sleeping monitor and shows it at its own resolution every time.</li>
+                <li>Fixed Remio Host sometimes using a whole CPU core while nobody was connected - If it ever gets stuck like that, it now notices within ten minutes and restarts itself once, quietly, so your Mac stays cool and quiet.</li>
+                <li>Fixed a MacBook screen that could stay black after you quit Remio Host right after opening the lid - Remio Host now brings the screen&#x27;s light back before it closes.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sat, 19 Dec 2026 20:41:59 GMT</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.11/Remio-Host-4.2.11-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="utxduC/EUxSy5E6EaBATPTgo+ztCPQzfJ/in/wG6lNWuSssoQBGjRoczrYsCoh+mbMdVhhvkS+dI7df5eAuKCA=="
+                length="31955851"
+            />
+        </item>
+        <item>
             <title>Version 4.2.10</title>
             <sparkle:version>2612190314</sparkle:version>
             <sparkle:shortVersionString>4.2.10</sparkle:shortVersionString>
