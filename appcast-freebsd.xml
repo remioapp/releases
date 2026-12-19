@@ -7,6 +7,23 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.2.0</title>
+            <sparkle:version>4.2.0</sparkle:version>
+            <pubDate>Sat, 19 Dec 2026 12:27:30 +0700</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for FreeBSD 4.2.0</h2>
+                <p>Several people in one session, more direct connections, Only this network, and a calmer Remio Host window.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.0-freebsd/Remio-Host-4.2.0-FreeBSD-amd64.pkg"
+                sparkle:version="4.2.0"
+                sparkle:os="freebsd"
+                length="12352869"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 3.8.0</title>
             <sparkle:version>3.8.0</sparkle:version>
             <pubDate>Sun, 15 Nov 2026 12:45:55 +0700</pubDate>
