@@ -4,6 +4,27 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.12</title>
+            <sparkle:version>2612201400</sparkle:version>
+            <sparkle:shortVersionString>4.2.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.12</h2>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed the first letter typed at your Mac&#x27;s sign-in screen going missing - When your Mac is waiting at its sign-in screen (after a restart or a log out), the name you type from your iPhone, iPad or another device now arrives in full, starting with the first letter.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sun, 20 Dec 2026 07:17:40 GMT</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.12/Remio-Host-4.2.12-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="c7J3WCwJShKCTV3SmpxwwFXR9KRg/TZ2B3u2zm+rT4hik8umA6QWtZTzAckT/3WFmpJvq70T5J/PPZe5YadoCg=="
+                length="31874925"
+            />
+        </item>
+        <item>
             <title>Version 4.2.11</title>
             <sparkle:version>2612200330</sparkle:version>
             <sparkle:shortVersionString>4.2.11</sparkle:shortVersionString>
