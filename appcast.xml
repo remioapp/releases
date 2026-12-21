@@ -4,6 +4,27 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.15</title>
+            <sparkle:version>2612212222</sparkle:version>
+            <sparkle:shortVersionString>4.2.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.15</h2>
+                <ul>
+                    <li>Fixed Face ID unlock that could stop halfway and leave your Mac locked - When you unlock your Mac with Face ID or Touch ID from your iPhone, iPad or another Mac, Remio Host now waits for the Mac's sign-in screen to take each key of your password before typing the next, so the whole password goes in and your Mac opens, even with a long password on a busy Mac.</li>
+                    <li>Fixed Face ID unlock being turned down after Remio Host restarts while you are connected - Unlocking with Face ID or Touch ID now works right away, without reconnecting.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Mon, 21 Dec 2026 15:29:23 -0000</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.15/Remio-Host-4.2.15-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="/5Wjz3cEyUUl0cSki3by0ugfQeOoQ+wjwpu5XfwDy+uArqG0fPtODss5f8EJRn19mzV/+Z0AMGfrO8q9vUrMDA=="
+                length="32233509"
+            />
+        </item>
+        <item>
             <title>Version 4.2.14</title>
             <sparkle:version>2612212132</sparkle:version>
             <sparkle:shortVersionString>4.2.14</sparkle:shortVersionString>
