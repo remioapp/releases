@@ -4,6 +4,27 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.13</title>
+            <sparkle:version>2612211856</sparkle:version>
+            <sparkle:shortVersionString>4.2.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.13</h2>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                <li>Fixed Face ID unlock not opening your Mac - When you unlock your Mac&#x27;s lock screen with Face ID or Touch ID from your iPhone, iPad or another Mac, Remio Host now clears anything left in the password box, like a key you pressed to wake the screen, before it types your password, so your Mac opens instead of refusing.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Mon, 21 Dec 2026 12:10:56 GMT</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.13/Remio-Host-4.2.13-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="xdwbbQq6efp58ygDzR4TAoe0AzfNmkP1WR54WRe8jPXYqXearNMqHZL8oJUiiPZOeQ+wkB30Jw3uYj+OtYXgCQ=="
+                length="31877662"
+            />
+        </item>
+        <item>
             <title>Version 4.2.12</title>
             <sparkle:version>2612201400</sparkle:version>
             <sparkle:shortVersionString>4.2.12</sparkle:shortVersionString>
