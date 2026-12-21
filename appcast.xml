@@ -4,6 +4,32 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.14</title>
+            <sparkle:version>2612212132</sparkle:version>
+            <sparkle:shortVersionString>4.2.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.14</h2>
+                <ul>
+                    <li>Fixed no picture when you connect to a Mac whose screen has gone to sleep - Remio Host now wakes the screen the moment your iPhone, iPad or another device connects, instead of waiting for someone to touch the Mac.</li>
+                    <li>Fixed a MacBook with its lid closed that could stop showing a picture after your device reconnected - When macOS stops handing Remio Host the screen, Remio Host now restarts itself quietly as soon as nobody is connected, so your next connection shows the screen again without you having to open the Mac.</li>
+                    <li>Fixed a Mac with no monitor saying it has no screen to share after you switch devices - A Mac mini without a display now shows its screen to the device that takes over the session, even when macOS is slow to list its screens.</li>
+                    <li>Fixed your devices being asked to turn on a screen before using this Mac as a second display while another device controls it - The Mac's screen is only dark because of that session, so your iPhone or iPad can add a second display right away.</li>
+                    <li>Fixed the device that loses a session showing a stretched or frozen picture - When another of your devices takes over, the one handing over keeps a clean picture until the switch finishes, and gets its picture back if the other device never arrives.</li>
+                    <li>Fixed the picture changing shape on the device in a session when another device started to connect and then gave up.</li>
+                    <li>Fixed devices that could not connect through strict networks after Remio Host had been idle for a day - Remio Host now renews its connection details before they run out, so your devices can reach this Mac from any network.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Mon, 21 Dec 2026 14:46:37 GMT</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.14/Remio-Host-4.2.14-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="qfl5qtcEYujjwIpTuPlc3muZsJ/MRu3B2RKt/o9o7oV1OAL5eN87adv8DUwvwbi4B7+C3DmNJSO0Y06cuy1lCA=="
+                length="32228635"
+            />
+        </item>
+        <item>
             <title>Version 4.2.13</title>
             <sparkle:version>2612211856</sparkle:version>
             <sparkle:shortVersionString>4.2.13</sparkle:shortVersionString>
