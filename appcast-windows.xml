@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.2.7</title>
+            <sparkle:version>4.2.7</sparkle:version>
+            <sparkle:shortVersionString>4.2.7</sparkle:shortVersionString>
+            <pubDate>Tue, 22 Dec 2026 05:57:39 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Host 4.2.7</h2>
+                <p>Shared sessions keep going, ask to join, clean switches between devices</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.7-win/Remio-Host-Windows-x64-Setup.exe"
+                sparkle:version="4.2.7"
+                sparkle:shortVersionString="4.2.7"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS"
+                sparkle:edSignature="413M/FI9Aj3XhfiPnzoXPq7jWIsSv32q3DYS5IzUhP2iOp4H6Y5dG9X8XEVSvECzA6TDgcDiFlOODC1BoZmKBg=="
+                length="35613536"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.2.6</title>
             <sparkle:version>4.2.6</sparkle:version>
             <sparkle:shortVersionString>4.2.6</sparkle:shortVersionString>
