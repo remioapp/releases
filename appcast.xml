@@ -4,6 +4,46 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.2.16</title>
+            <sparkle:version>2612231955</sparkle:version>
+            <sparkle:shortVersionString>4.2.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.2.16</h2>
+                <ul>
+                    <li>A sharp picture while your Mac records its screen - When another app on this Mac was recording the screen, the picture could go soft for a minute, or drop from 120 to 60 frames per second and stay there. It now stays sharp, and 120 comes back by itself.</li>
+                    <li>A second display connects on more networks - A device used as a second display now finds its way straight to this computer on more mobile, hotel and office networks, where it used to say there was no direct path. It needs the latest Remio on the device.</li>
+                    <li>A kept place in a shared session - Someone you let in whose network drops now has 90 seconds to come back to the same place, without asking you again.</li>
+                    <li>Your account works in mainland China - When Google can't be reached, Remio Host now goes through remio.net by itself, with no VPN: sign in with email, and this computer shows up on your other devices.</li>
+                    <li>Updates arrive in mainland China - When the usual download server does not answer, Remio Host now gets the same signed update from remio.net by itself, no VPN needed.</li>
+                    <li>Fixed a black screen on every connection from a device that had once used several screens with this Mac - The picture now comes up, also after you go back to one screen.</li>
+                    <li>Fixed your monitors being moved around after a session - When one of your monitors was off as you connected and on again when you disconnected, the main screen could end up on another monitor. Your arrangement now stays the way you set it.</li>
+                    <li>Fixed a monitor that lit up and showed your desktop to the room while you were connected - A monitor of yours that wakes, is switched on or is plugged back in during a session now turns off within about a second, like the other screens, and comes back when you disconnect. If you are at the Mac, signed in, and need it sooner, press Esc twice on its keyboard.</li>
+                    <li>Fixed a monitor that could stay off after a session - A monitor you had been using that was still asleep when you connected now stays on when you disconnect, and if Remio Host closes unexpectedly while your screens are off, they all come back when it opens again.</li>
+                    <li>Fixed Sleep on a MacBook closed on a monitor while a device is connected - Choosing Sleep from the Apple menu woke the Mac again a second later, and its lock screen could stay black, on your device and at the Mac. It now goes to sleep and wakes to its lock screen.</li>
+                    <li>Fixed this Mac waking up by itself all night - Another device with Remio open on the same network kept waking it from sleep, sometimes every minute. It now stays asleep until you wake it, connect to it or choose Wake on a device.</li>
+                    <li>Fixed the wrong reason after you put this Mac to sleep - Your device said the keep-awake time had run out. It now says only that this Mac went to sleep.</li>
+                    <li>Fixed the pointer not moving in some apps on this Mac while you control it - Games, and apps that hold the pointer such as a remote desktop window running here, now follow your pointer when you move or drag.</li>
+                    <li>Fixed the pointer stepping on your phone when you use this Mac's own mouse or trackpad - On an iPhone or iPad in Trackpad style, the pointer now glides along with your hand at the Mac, as smooth as the rest of the picture.</li>
+                    <li>Fixed Remio Host getting stuck when one device left at the very moment another was connecting - No device could connect to this Mac until Remio Host started again. The next device now connects as usual.</li>
+                    <li>Fixed a session with sound and no picture on some large, nearly square screens - Devices that receive H.264 video now get a picture there too.</li>
+                    <li>Fixed a device losing its new pairing - One that removed this Mac while this Mac was off the internet, then paired again on your network, was forgotten as soon as this Mac came back online. It now stays paired.</li>
+                    <li>Fixed files that waited behind one that could not finish - If Remio Host starts again while a file is on its way, that file now ends at once and the next ones go.</li>
+                    <li>Fixed a slow start to a session on a Mac with a very long list of paired devices - The picture no longer waits several seconds when the Devices page is open.</li>
+                    <li>Fixed Remio Host closing when VoiceOver read the code for a guest.</li>
+                    <li>Fixed the PIN and the guest code showing their digits in the wrong order in Arabic.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Wed, 23 Dec 2026 14:44:31 -0000</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.16/Remio-Host-4.2.16-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="qMT6t6RY/5RNzM4MrpXj+BDvWoEcgladiqRke4NDsWJiD/TAGsD1cPWVBe1JUUwBl4ljusbV1DCm3tkQ3iamBw=="
+                length="32525554"
+            />
+        </item>
+        <item>
             <title>Version 4.2.15</title>
             <sparkle:version>2612212222</sparkle:version>
             <sparkle:shortVersionString>4.2.15</sparkle:shortVersionString>
