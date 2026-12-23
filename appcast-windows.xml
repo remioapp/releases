@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.2.16</title>
+            <sparkle:version>4.2.16</sparkle:version>
+            <sparkle:shortVersionString>4.2.16</sparkle:shortVersionString>
+            <pubDate>Wed, 23 Dec 2026 23:43:39 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Host 4.2.16</h2>
+                <p>Your PC's screen comes up sooner on Windows 11 and on PCs with Intel graphics, goes back to full speed by itself after it froze once, and can be unlocked with Face ID or Touch ID from your iPhone, iPad, Mac or Android phone.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.16-win/Remio-Host-Windows-x64-Setup.exe"
+                sparkle:version="4.2.16"
+                sparkle:shortVersionString="4.2.16"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS"
+                sparkle:edSignature="j731X9rFzmhq+wiPRGpHwN+SAexChWl++TKxi3ScPyuD7SN5TUyc6ZPMrLAgIi66fl52bSU2OB3VXu2SVHVPBA=="
+                length="35725688"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.2.7</title>
             <sparkle:version>4.2.7</sparkle:version>
             <sparkle:shortVersionString>4.2.7</sparkle:shortVersionString>
