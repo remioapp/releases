@@ -7,6 +7,61 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.2.16</title>
+            <sparkle:version>4.2.16</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 14:09:48 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.2.16</h2>
+                <p>A new window, every one of your computer's screens on Wayland, real touch and pen, a desktop in your device's own shape, and many fixes.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.16-linux/Remio-Host-4.2.16-linux-x86_64.AppImage"
+                sparkle:version="4.2.16"
+                sparkle:os="linux"
+                sparkle:arch="x86_64"
+                sparkle:edSignature="ODpUmo/lSKk0sD6IfkNeCd1rWfMYbjTrKQpauonA8z4z/Tqf+u1/a8c14nqMy6/SKJOg8QukIxYc9eFyw19nDw=="
+                length="57547256"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.2.16 (aarch64)</title>
+            <sparkle:version>4.2.16</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 14:09:48 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.2.16</h2>
+                <p>A new window, every one of your computer's screens on Wayland, real touch and pen, a desktop in your device's own shape, and many fixes.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.16-linux/Remio-Host-4.2.16-linux-aarch64.AppImage"
+                sparkle:version="4.2.16"
+                sparkle:os="linux"
+                sparkle:arch="aarch64"
+                sparkle:edSignature="mqe8azMi1c17LDwICOh71C0x4mvSOMokE1PAvCJ6YO5tMgo8dwh+0n2IEIommhQQV7S8JMgUNFa5QvMQCU6dDw=="
+                length="74258952"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.2.16 (armhf)</title>
+            <sparkle:version>4.2.16</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 14:09:48 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.2.16</h2>
+                <p>A new window, every one of your computer's screens on Wayland, real touch and pen, a desktop in your device's own shape, and many fixes.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.2.16-linux/Remio-Host-4.2.16-linux-armhf.AppImage"
+                sparkle:version="4.2.16"
+                sparkle:os="linux"
+                sparkle:arch="armhf"
+                sparkle:edSignature="gbt7rpMSBJELbOyxZ+fAkyBfE2VHDadaQQZRmZHAHuZvnO6wk2U0/VWoflkDpe+hx0uGweckBxMTsAQ7qQsVDw=="
+                length="74661252"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.2.1</title>
             <sparkle:version>4.2.1</sparkle:version>
             <pubDate>Mon, 21 Dec 2026 09:19:39 +0000</pubDate>
