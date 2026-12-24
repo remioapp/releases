@@ -105,6 +105,7 @@
 | 👆 **Real touch on Mac** | Several fingers at once in Direct Touch, on a Mac with macOS 27.3 or later. |
 | 🎮 **Controller check** | Measure Controller checks for drift, worn sticks and triggers that do not reach the end. |
 | 🪟 **Windows that fit your second display** | Windows fit the second display you add, and Bring Windows Here in the Displays panel moves them to it. |
+| 🐧 **Every screen of your Linux computer** | Look at any screen, or all of them at once, on GNOME, KDE Plasma, Sway and Hyprland. The desktop takes your device's exact shape, your pen draws with pressure on GNOME and KDE Plasma, and a right-click on a file sends it to your device. |
 
 <sub>Some features need the latest Remio Host on your computer.</sub>
 
