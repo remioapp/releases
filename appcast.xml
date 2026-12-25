@@ -4,6 +4,66 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.3.0</title>
+            <sparkle:version>2612251802</sparkle:version>
+            <sparkle:shortVersionString>4.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.3.0</h2>
+                <ul>
+                    <li>Your Steam games, one tap away - Below your apps, your device now lists the Steam games installed on this Mac, the ones you played last first. Tap one to start it.</li>
+                    <li>Connect only through Tailscale - If you use Tailscale, a new switch in Settings keeps every session on your own Tailscale network. Tailscale must be running on this Mac and on your device, with "Go through Tailscale when both devices are on the same Tailscale network" turned on in Remio's settings on the device. Off unless you turn it on.</li>
+                    <li>Move the pointer onto this Mac's other screens - With Follow the pointer on, push the pointer past the edge of the screen you see and it goes onto the screen beside it, then your device shows that screen. It used to stop at the edge.</li>
+                    <li>Disconnect a device and keep sharing - The card of the device using this Mac now has a Disconnect button. It ends that session only, so the device can connect again whenever you like. Stop sharing used to be the only button there, and it kept every device out until you started sharing again.</li>
+                    <li>A steady picture on networks that lose data - Far from home on hotel Wi-Fi or a busy network, the picture used to stop for a moment again and again. Remio Host now notices and sends the picture in a way that gets through, so it keeps moving. Every device benefits, without an update.</li>
+                    <li>Face ID and Touch ID unlock wake the lock screen - When this Mac shows only its clock, Remio now wakes the screen and waits for the password box, instead of stopping right away and asking you to press a key.</li>
+                    <li>Fixed a cause of sessions staying on the relay server when your phone had both Wi-Fi and mobile data on - Remio could settle for a path over mobile data and then not use it. It now goes for the direct connection on the network you are using.</li>
+                    <li>Fixed sharing a session while Only this network is on - The switch that lets others join is back during a session, and a device on your network can join, or ask the person in control. The device needs the latest Remio app.</li>
+                    <li>Fixed a session being taken over without a question - When you used this computer over your own network and someone else was watching, a third device could take over your session with one tap. It now sees who is using the computer and asks first.</li>
+                    <li>Fixed a guest being able to use the owner's buttons - A guest using your Mac with mouse and keyboard turned on could stop sharing or change which devices can connect, and any guest in control could do it from the menu bar icon. While a guest has mouse and keyboard, those buttons now work only for someone at this Mac.</li>
+                    <li>Fixed a guest being asked to let your other device in - While a guest had your Mac to themselves and one of your devices asked to join, the guest could answer for you. The guest is no longer asked, and your device can take over the session.</li>
+                    <li>Fixed a mouse button or key staying held down - When someone sharing your session lost control or left in the middle of a drag, this Mac kept the button held and the pointer went on dragging. Control changing hands now lets go.</li>
+                    <li>Fixed Lock mouse throwing the pointer off the screen you were on - With "All screens at once" on, the first move took the pointer back to the edge of the main screen. It now goes on from where it is, across all your screens.</li>
+                    <li>Fixed "All screens at once" staying on one screen - When one of the Mac's two screens went away and came back during a session, you kept seeing only one, and turning the switch on again did nothing. Both screens now come back by themselves.</li>
+                    <li>Fixed the wrong screen showing, or clicks landing in the wrong place, after turning "All screens at once" off - Your device could end up on a screen you had added instead of the one made for it, or keep the old layout when a screen was added or removed at the same moment.</li>
+                    <li>Fixed Disconnect and Block doing nothing for an iPad used as a drawing tablet - Both now end the tablet right away, and so does Remove from the account. The iPad is also listed once on the Devices page, not twice.</li>
+                    <li>Fixed black bars, and clicks landing in the wrong place, after the screen resolution on this Mac changed during a session - With Keep screen on in Settings, or one of this Mac's own screens picked on your device, the picture kept its old shape until you connected again. It now takes the new shape right away.</li>
+                    <li>Fixed clicks landing on another screen after you turned your device, or resized its window, while it showed one of this Mac's own screens - The picture now takes the new size, and the pointer stays on the screen you see.</li>
+                    <li>Fixed an accessory's question going by unseen while Remio Host's window was closed - The window now opens with it. If nobody answers within 45 seconds, this Mac and a device with the latest Remio say so instead of "Declined", and you can send it again.</li>
+                    <li>This Mac is out of reach far less often on some networks - Some internet providers cut its line to Remio every minute or less, and connecting in those seconds ended with "Your computer isn't responding". Remio Host now renews the line before it is cut.</li>
+                    <li>Fixed a narrow, soft picture on a phone held sideways with Split Keyboard - The strip above the keys now spans the width of your screen and sharpens sooner after you turn the phone.</li>
+                    <li>Fixed being locked out of your own session by your second display - If a phone or tablet joined as a second display while you were using this Mac, losing your network for a moment, or leaving and connecting again, could keep you out until that display stopped. You now get straight back in, and the second display keeps running.</li>
+                    <li>Fixed a shared session changing hands on its own - When someone watching a session lost their connection for a moment on the same network, they could come back in control, and the person using this Mac was disconnected. They now come back to watching.</li>
+                    <li>Fixed the on-screen keyboard staying closed, or covering the box you type in, after someone used this Mac from a device with a real keyboard - The next device now hears about every box you tap, as it should.</li>
+                    <li>Fixed "last used" on the Devices page counting from the start of a session - After two hours of use, a device that had just left was shown as last used two hours ago. It now counts from when it left.</li>
+                    <li>Fixed several iPhones and iPads shown under the wrong name in the device list - Each is now called by the name on its box, the newest models too.</li>
+                    <li>Fixed a cause of "Connected, but no picture arrived" when you come back to this Mac right after a session - macOS can be slow to offer the new session's screen, for a few seconds or much longer. Remio Host now goes ahead without waiting for it.</li>
+                    <li>Fixed a session that showed only a blur or one flat color - In some sessions Remio sent a picture just a few dots wide. It now shows your real desktop, and if this Mac's screen will not turn on, your device tells you there is no screen to share.</li>
+                    <li>Fixed "That computer has no desktop to show" on a Mac you could use - Right after a restart, or while you were signed in, Remio could go by an old answer about who was using the screen, or still answer from the sign-in screen, and turn your device away. It now checks again first, and the sign-in screen part steps aside once someone is signed in.</li>
+                    <li>Fixed "Connected, but no picture arrived" on some Macs that were locked - Every connection could end before the lock screen showed. The picture now comes up right away.</li>
+                    <li>Fixed a cause of passwords that stopped part-way at this Mac's sign-in screen - After a restart, a password with a capital letter or a symbol, typed or saved, could stop after its first characters, and the next connection then took about half a minute. The whole password now goes in.</li>
+                    <li>Fixed a session closing by itself when macOS was slow to offer its screen, for example right after you add a display - Remio Host now keeps the session and brings the picture back once macOS catches up.</li>
+                    <li>Fixed the picture freezing for 4 to 5 seconds on a Windows PC when you turn on Only this network during its session - A PC on your network that came in over the internet now moves to your own network with a pause of less than a second. It needs the latest Remio on the PC.</li>
+                    <li>Fixed some Xiaomi and POCO phones shown as a computer in the device list - They now have the phone icon.</li>
+                    <li>Fixed a long frozen picture when another device starts to take over this Mac and never finishes - If it does not answer, for example because its network dropped, the device you were using now usually gets its picture back in about 5 seconds.</li>
+                    <li>Fixed a long frozen picture when you turn your device or resize its window just as another one tries to connect to this Mac and gives up - The picture now comes back within about 5 seconds, then takes the size you chose.</li>
+                    <li>Fixed extra screens that went on showing after another device took over this Mac - If a device had several of its screens open, only the first one stopped. Now they all close, and the device is told who took over.</li>
+                    <li>Fixed an empty strip between your screens after you took this Mac over from another device - A display you then added could open twice, the second one out of sight between the two. It now opens once, right beside the first.</li>
+                    <li>Fixed nothing happening when you turned your device or resized its window while another one was stuck connecting - The screen now takes the size you chose right away.</li>
+                    <li>Fixed the wrong screen after a dropped connection on a MacBook with a second display - With a phone or tablet as this MacBook's second display, the device in control could come back from a dropped connection to that display's picture instead of its own. It now comes back to its own screen.</li>
+                    <li>Fixed a session that closed when you turned off All screens at once, or came back to several screens, on a Mac with no monitor - macOS could switch off the screen you were looking at, and keep doing so each time you connected. One screen now takes one tap there.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 25 Dec 2026 14:31:53 -0000</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.0/Remio-Host-4.3.0-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="HbpG0GD0Wpd0K00i76ZmscfpAa+cHc9RKQtYXKeXZA0nWLhF1m4p1tfrUsf/53hJcri2wOaU/PyWiblgrmm2DA=="
+                length="33025318"
+            />
+        </item>
+        <item>
             <title>Version 4.2.16</title>
             <sparkle:version>2612231955</sparkle:version>
             <sparkle:shortVersionString>4.2.16</sparkle:shortVersionString>
