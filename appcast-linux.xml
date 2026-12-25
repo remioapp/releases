@@ -7,6 +7,61 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.3.0</title>
+            <sparkle:version>4.3.0</sparkle:version>
+            <pubDate>Fri, 25 Dec 2026 14:33:37 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.3.0</h2>
+                <p>Remio Host 4.3.0 turns your iPad into a drawing tablet for this computer, keeps the picture moving on networks that lose data, and ends many black screens and dropped sessions on GNOME and KDE Plasma.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.0-linux/Remio-Host-4.3.0-linux-x86_64.AppImage"
+                sparkle:version="4.3.0"
+                sparkle:os="linux"
+                sparkle:arch="x86_64"
+                sparkle:edSignature="pevnL/n+PuGGRe2zrKmSgb/w3f3+ukUH588PbQSJffaZMvt2Z9ebkj4DApXef5wHVaRRO/EnB5QqE180AglvBg=="
+                length="57784824"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.3.0 (aarch64)</title>
+            <sparkle:version>4.3.0</sparkle:version>
+            <pubDate>Fri, 25 Dec 2026 14:33:37 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.3.0</h2>
+                <p>Remio Host 4.3.0 turns your iPad into a drawing tablet for this computer, keeps the picture moving on networks that lose data, and ends many black screens and dropped sessions on GNOME and KDE Plasma.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.0-linux/Remio-Host-4.3.0-linux-aarch64.AppImage"
+                sparkle:version="4.3.0"
+                sparkle:os="linux"
+                sparkle:arch="aarch64"
+                sparkle:edSignature="scfAd7Dz87vgCAtqIoKsmKtrUgog7EoYKNaBxggLCmWkVlASLrwdZq8y7F+2thFXMA64+dgf1kHg7uYJBLVUDw=="
+                length="74426888"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.3.0 (armhf)</title>
+            <sparkle:version>4.3.0</sparkle:version>
+            <pubDate>Fri, 25 Dec 2026 14:33:37 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.3.0</h2>
+                <p>Remio Host 4.3.0 turns your iPad into a drawing tablet for this computer, keeps the picture moving on networks that lose data, and ends many black screens and dropped sessions on GNOME and KDE Plasma.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.0-linux/Remio-Host-4.3.0-linux-armhf.AppImage"
+                sparkle:version="4.3.0"
+                sparkle:os="linux"
+                sparkle:arch="armhf"
+                sparkle:edSignature="Vl6xCjoQeJfCoB1vQdeJF98WA1z69M4g3VkXSj1ad8at0MLpEp87oEuCi+4qp3RB53mEuBaez37HSQiP3Nv4CA=="
+                length="74829188"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.2.16</title>
             <sparkle:version>4.2.16</sparkle:version>
             <pubDate>Thu, 24 Dec 2026 14:09:48 +0000</pubDate>
