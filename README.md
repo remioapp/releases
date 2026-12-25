@@ -97,14 +97,18 @@
 
 | Feature | What you get |
 |---|---|
+| 🤿 **Skydive, from your iPhone or iPad** | Write what your Mac or Windows PC should do, and Remio puts it in Skydive in ChatGPT, ready for you to send. Stop is one tap away. Needs Remio 4.3 on your iPhone or iPad. |
 | 📶 **A steady picture on networks that lose data** | On hotel Wi-Fi or a busy network far from home, the picture keeps moving instead of stopping again and again. On Mac, Windows and Linux. |
 | 🎮 **Steam games in Apps on a Mac** | The Steam games installed on your Mac are listed below your apps, the ones you played last first. Tap one to start it. |
 | 🎨 **Your iPad as a drawing tablet for Linux** | Draw on a Linux computer with your iPad and Apple Pencil while you look at the computer's own screens. |
+| 🌈 **HDR on Linux** | While the computer's own monitor is in HDR on GNOME 50 or Sway 1.12, or newer, a device with an HDR screen shows the desktop with its real brightness and color. |
+| 🔌 **Your Android phone on a cable, on Linux** | Plug your Android phone or tablet into a Linux computer and the session goes over the USB cable. |
+| 🖥️ **One of your PC's own monitors as a display** | Windows can send a monitor plugged into it as a display of its own. It shows up on your device with a coming update of the Remio app. |
 | 🔒 **Connect only through Tailscale** | If you use Tailscale, a switch in Remio Host for Mac keeps the picture, sound and control of your sessions on your own Tailscale network. |
 | 🖥️ **All your PC's screens at once** | Show every screen of your Windows PC together, or go back to one, without reconnecting. |
 | 🟢 **Older NVIDIA drivers on Windows** | Remio Host now uses the graphics card with most older drivers too, such as the ones for a GeForce GTX 650 or GTX 760. |
 
-<sub>These come with Remio Host 4.3 on your computer. The Remio 4.2 apps already work with it.</sub>
+<sub>These come with Remio Host 4.3 on your computer. The Remio 4.2 apps already work with it, except where a row says otherwise.</sub>
 
 ## 🆕 New in Remio 4.2
 
