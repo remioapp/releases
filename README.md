@@ -93,6 +93,19 @@
   <img src=".github/media/gallery.webp" width="880" alt="Remio on iPhone, an iPad as a second display, every display around you on Apple Vision Pro, and a game with a controller on iPhone">
 </p>
 
+## 🆕 New in Remio Host 4.3
+
+| Feature | What you get |
+|---|---|
+| 📶 **A steady picture on networks that lose data** | On hotel Wi-Fi or a busy network far from home, the picture keeps moving instead of stopping again and again. On Mac, Windows and Linux. |
+| 🎮 **Steam games in Apps on a Mac** | The Steam games installed on your Mac are listed below your apps, the ones you played last first. Tap one to start it. |
+| 🎨 **Your iPad as a drawing tablet for Linux** | Draw on a Linux computer with your iPad and Apple Pencil while you look at the computer's own screens. |
+| 🔒 **Connect only through Tailscale** | If you use Tailscale, a switch in Remio Host for Mac keeps the picture, sound and control of your sessions on your own Tailscale network. |
+| 🖥️ **All your PC's screens at once** | Show every screen of your Windows PC together, or go back to one, without reconnecting. |
+| 🟢 **Older NVIDIA drivers on Windows** | Remio Host now uses the graphics card with most older drivers too, such as the ones for a GeForce GTX 650 or GTX 760. |
+
+<sub>These come with Remio Host 4.3 on your computer. The Remio 4.2 apps already work with it.</sub>
+
 ## 🆕 New in Remio 4.2
 
 | Feature | What you get |
