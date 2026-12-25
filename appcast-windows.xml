@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.3.0</title>
+            <sparkle:version>4.3.0</sparkle:version>
+            <sparkle:shortVersionString>4.3.0</sparkle:shortVersionString>
+            <pubDate>Fri, 25 Dec 2026 14:36:16 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Host 4.3.0</h2>
+                <p>Remio Host 4.3.0 shows all your screens at once without reconnecting, and keeps the picture moving on networks that lose data.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.0-win/Remio-Host-Windows-x64-Setup.exe"
+                sparkle:version="4.3.0"
+                sparkle:shortVersionString="4.3.0"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS"
+                sparkle:edSignature="lN5O1fN6M42p7GWFcwvZe1Ik8qPX0axKSIK37+6zcInJBHCURGdo39Fo2YCK59+wl0arOuWlUTqDo1TjsZ7EAw=="
+                length="35957944"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.2.16</title>
             <sparkle:version>4.2.16</sparkle:version>
             <sparkle:shortVersionString>4.2.16</sparkle:shortVersionString>
