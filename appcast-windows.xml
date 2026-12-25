@@ -16,7 +16,7 @@
             <description><![CDATA[
                 <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
                 <h2>Remio Host 4.3.0</h2>
-                <p>Remio Host 4.3.0 shows all your screens at once without reconnecting, and keeps the picture moving on networks that lose data.</p>
+                <p>Remio Host 4.3.0 puts your words in Skydive from your iPhone or iPad, unlocks your PC with your face or fingerprint, and shows all your screens at once without reconnecting.</p>
             ]]></description>
             <enclosure
                 url="https://github.com/remioapp/releases/releases/download/v4.3.0-win/Remio-Host-Windows-x64-Setup.exe"
