@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Remio</b> (Remio Remote Desktop, <a href="https://remio.net">remio.net</a>) is a free remote desktop app that lets you control your Mac, Windows PC or Linux computer from an iPhone, iPad, Android phone or tablet, Mac, Windows PC, Apple TV or Apple Vision Pro - at home or over the internet. This repository holds the official installers.
+  <b>Remio</b> (Remio Remote Desktop, <a href="https://remio.net">remio.net</a>) is a free remote desktop app that lets you control your Mac, Windows PC or Linux computer from an iPhone, iPad, Android phone or tablet, Mac, Windows PC, Linux PC, Apple TV or Apple Vision Pro - at home or over the internet. This repository holds the official installers.
 </p>
 
 <p align="center">
@@ -93,6 +93,10 @@
   <img src=".github/media/gallery.webp" width="880" alt="Remio on iPhone, an iPad as a second display, every display around you on Apple Vision Pro, and a game with a controller on iPhone">
 </p>
 
+## 🐧 New: Remio for Linux
+
+Open your Mac, Windows PC or another Linux computer from your Linux desktop or laptop, and work on it as if you were sitting there: its sound, its screens, your shortcuts, files both ways, and typing in your own language. Made for GNOME, KDE Plasma and other desktops, on Wayland and X11, in 18 languages. **[Get it](https://remio.net/download)** as an AppImage, .deb, .rpm or Arch package, for x86_64 and arm64.
+
 ## 🆕 New in Remio Host 4.3
 
 | Feature | What you get |
@@ -136,7 +140,7 @@ Earlier: Remio Workspace - several computers side by side on one iPhone or iPad,
 |---|---|
 | 👆 **Touch that makes sense** | Trackpad mode or Direct Touch · tap, two-finger right-click, pinch, press-and-drag · three-finger swipes for desktops and Mission Control · Apple Pencil and S Pen draw as a pen · keyboards, mice and trackpads just work |
 | 🎛️ **The Control Board** | Keyboard, zoom, volume, files, apps, displays and settings on one board - drag anything to where your thumb lives, and add buttons of your own |
-| 🖥️ **A second display** | An iPhone, iPad, Android phone or tablet, Mac, Windows PC or Apple TV becomes an extra screen for a Mac, Windows PC or Linux computer. It extends the desktop instead of copying it, and the first one is free |
+| 🖥️ **A second display** | An iPhone, iPad, Android phone or tablet, Mac, Windows PC, Linux PC or Apple TV becomes an extra screen for a Mac, Windows PC or Linux computer. It extends the desktop instead of copying it, and the first one is free |
 | 🎮 **Games** | Game mode sets up a session for playing · on a Windows or Linux computer, up to four controllers show up as real Xbox 360 or DualShock 4 controllers, with rumble · on a Mac, up to four controllers show up as real DualShock 4 controllers, with rumble · up to 240 fps on the Mac and Windows apps |
 | 🤝 **Help and play together** | Invite someone to help with a code or a link · invite a friend to play with just a controller · let others join a session and ask for control |
 | 🥽 **Apple Vision Pro** | Your computer in a window - move it where you like and drag a corner to resize · the Remio space puts every open display around you, in an arrangement made for the work |
@@ -156,7 +160,7 @@ Earlier: Remio Workspace - several computers side by side on one iPhone or iPad,
 | Platform | Get it | Runs on |
 |---|---|---|
 | 🍎 **macOS** | [Download the PKG](https://remio.net/download) | macOS 15 Sequoia or later · Apple silicon |
-| 🪟 **Windows** | [Download the installer](https://remio.net/download) · `winget install Remio.RemioHost` | Windows 10 (1809) or later · x64 |
+| 🪟 **Windows** | [Download the installer](https://remio.net/download) | Windows 10 (1809) or later · x64 |
 | 🐧 **Linux** | [AppImage · .deb · .rpm · Arch](https://remio.net/download) | Ubuntu 22.04+, Debian 12+, Fedora 36+, Arch and more · X11 or Wayland · x86_64 |
 | 🍓 **Raspberry Pi** | [.deb · AppImage](https://remio.net/download) | Raspberry Pi OS Bookworm or newer · 64-bit recommended on Pi 3, 4 and 5 |
 | 😈 **FreeBSD** | [pkg](https://remio.net/download) | FreeBSD 14 · amd64 |
@@ -171,11 +175,12 @@ Earlier: Remio Workspace - several computers side by side on one iPhone or iPad,
 | 📺 **Apple TV** | [App Store on Apple TV](https://apps.apple.com/app/remio-remote-desktop/id6759306575) | tvOS 18 or later |
 | 🥽 **Apple Vision Pro** | [App Store](https://apps.apple.com/app/remio-remote-desktop/id6759306575) | visionOS 26 or later |
 | 🤖 **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.remio.client) | Android 12 or later |
-| 🪟 **Windows** | [Download the installer](https://remio.net/download) · `winget install Remio.RemioClient` | Windows 10 / 11 · x64 |
+| 🪟 **Windows** | [Microsoft Store](https://apps.microsoft.com/detail/9N2L0Z5049GC) | Windows 10 / 11 · x64 |
+| 🐧 **Linux** (new) | [AppImage · .deb · .rpm · Arch](https://remio.net/download) | Ubuntu 22.04+, Debian 12+, Fedora 36+, Arch and more · Wayland or X11 · x86_64 / arm64 |
 
-Apps from the App Store and Google Play update themselves. Remio Host updates itself on Mac and on Windows (or through winget); Linux, Raspberry Pi and FreeBSD packages are on the [download page](https://remio.net/download).
+Apps from the App Store, Google Play and the Microsoft Store update themselves. Remio Host updates itself on Mac and on Windows; its Linux, Raspberry Pi and FreeBSD packages are on the [download page](https://remio.net/download). Remio for Linux, the app you control from, updates itself as an AppImage; its .deb, .rpm and Arch packages tell you about a new version and you download it again.
 
-<sub>🗂️ Every installer is also attached to a <a href="https://github.com/remioapp/releases/releases">GitHub Release</a>. Tags: <code>vX.Y.Z</code> macOS Host · <code>-win</code> Windows Host and the Windows app · <code>-linux</code> Linux and Raspberry Pi · <code>-freebsd</code> FreeBSD · <code>-android</code> Android Host.</sub>
+<sub>🗂️ Every installer is also attached to a <a href="https://github.com/remioapp/releases/releases">GitHub Release</a>. Tags: <code>vX.Y.Z</code> macOS Host · <code>-win</code> Windows Host · <code>-linux</code> Linux and Raspberry Pi Host · <code>-linux-client</code> Remio for Linux · <code>-freebsd</code> FreeBSD · <code>-android</code> Android Host.</sub>
 
 ## 🚀 Up and running in a minute
 
@@ -212,7 +217,7 @@ Yes - at home, at work or on cellular, without opening ports on your router. The
 No - you pair by scanning the computer's QR code or typing its Device ID and six-digit PIN. An account is only needed to see your computers on all your devices or to subscribe to Remio Pro.
 
 **Can I use my iPad or Android tablet as a second monitor for Windows?**
-Yes - an iPhone, iPad, Android phone or tablet, Mac, Windows PC or Apple TV can be an extra display for a Mac, Windows PC or Linux computer. It extends the desktop instead of copying it, and the first extra display is free.
+Yes - an iPhone, iPad, Android phone or tablet, Mac, Windows PC, Linux PC or Apple TV can be an extra display for a Mac, Windows PC or Linux computer. It extends the desktop instead of copying it, and the first extra display is free.
 
 **Can I play PC games with Remio?**
 Yes - Game mode sets up a session for playing, and on a Windows or Linux computer up to four controllers show up as real Xbox 360 or DualShock 4 controllers, with rumble. On a Mac they show up as real DualShock 4 controllers. The Mac and Windows apps go up to 240 fps on fast screens.
@@ -227,7 +232,7 @@ Yes - video, audio, input, clipboard and files are end-to-end encrypted, and you
 Yes - turn on "Keep awake with lid closed" in Remio Host on a Mac with Apple silicon, and keep working with the lid shut. No dummy HDMI plug.
 
 **Which devices does Remio support?**
-You can control from iPhone, iPad, Android (12 or later), Mac, Windows 10/11, Apple TV and Apple Vision Pro. The computer you control can run macOS 15 or later (Apple silicon), Windows 10/11, Linux (X11 or Wayland), Raspberry Pi OS, FreeBSD 14 or Android 14 or later.
+You can control from iPhone, iPad, Android (12 or later), Mac, Windows 10/11, Linux (Ubuntu 22.04 or newer, Fedora, Arch and more), Apple TV and Apple Vision Pro. The computer you control can run macOS 15 or later (Apple silicon), Windows 10/11, Linux (X11 or Wayland), Raspberry Pi OS, FreeBSD 14 or Android 14 or later.
 
 ## 🔗 Links
 
