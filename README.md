@@ -97,6 +97,16 @@
 
 Open your Mac, Windows PC or another Linux computer from your Linux desktop or laptop, and work on it as if you were sitting there: its sound, its screens, your shortcuts, files both ways, and typing in your own language. Made for GNOME, KDE Plasma and other desktops, on Wayland and X11, in 18 languages. **[Get it](https://remio.net/download)** as an AppImage, .deb, .rpm or Arch package, for x86_64 and arm64.
 
+## 📺 New: Remio for Apple TV 4.3
+
+| On Apple TV | What you get |
+|---|---|
+| 🎛️ **Your own buttons** | Put a key combination, some text or a whole sequence on one button of the session bar, and make and press it with just the remote. Six are free; Remio Pro has no limit. |
+| 🔍 **Find a computer and set up screens** | Find a computer by name, keep your main one first on Home, and pick a ready-made screen layout. |
+| 🎨 **Original colors** | See your Mac's own colors on your TV, with no conversion. |
+| 🖥️ **Every screen at once** (Remio Pro) | All your computer's screens in one picture, standing as they do on your desk, and a Windows PC's own monitor in a Workspace (Remio Host 4.3.0 or later on that PC). |
+| 🖱️ **Mouse lock for games** (Remio Pro) | With a Bluetooth mouse, look all the way around in a first-person game. |
+
 ## 🆕 New in Remio Host 4.3
 
 | Feature | What you get |
