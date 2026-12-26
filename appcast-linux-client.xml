@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>Remio for Linux</title>
+        <link>https://remio.net</link>
+        <language>en</language>
+        <item>
+            <title>Version 4.3.0 (x86_64)</title>
+            <sparkle:version>4.3.0</sparkle:version>
+            <pubDate>Sat, 26 Dec 2026 07:56:20 +0000</pubDate>
+            <enclosure url="https://github.com/remioapp/releases/releases/download/v4.3.0-linux-client/Remio-4.3.0-linux-x86_64.AppImage"
+                sparkle:version="4.3.0" sparkle:os="linux" sparkle:arch="x86_64" sparkle:edSignature="Gkp+cUBcF0VGqZjM9qqQ91wwidVW7kRigtcQgZwytyh1bOMCZNXbLq/+42EEL7FkRnckz03BGmPAVDZWrcsrCQ=="
+                length="62515704" type="application/octet-stream" />
+        </item>
+        <item>
+            <title>Version 4.3.0 (aarch64)</title>
+            <sparkle:version>4.3.0</sparkle:version>
+            <pubDate>Sat, 26 Dec 2026 07:56:21 +0000</pubDate>
+            <enclosure url="https://github.com/remioapp/releases/releases/download/v4.3.0-linux-client/Remio-4.3.0-linux-aarch64.AppImage"
+                sparkle:version="4.3.0" sparkle:os="linux" sparkle:arch="aarch64" sparkle:edSignature="MbKYecPezncROLq23+C6MCRNxvxPdrwf4aCs5ptX3D4E5fOsGigyoCEQZCjGR4OgwKd/AqYzF8HHPbmgicUwAA=="
+                length="59320840" type="application/octet-stream" />
+        </item>
+    </channel>
+</rss>
