@@ -102,7 +102,7 @@ Open your Mac, Windows PC or another Linux computer from your Linux desktop or l
 | On Apple TV | What you get |
 |---|---|
 | 🎛️ **Your own buttons** | Put a key combination, some text or a whole sequence on one button of the session bar, and make and press it with just the remote. Six are free; Remio Pro has no limit. |
-| 🔍 **Find a computer and set up screens** | Find a computer by name, and keep your main one first on Home. |
+| 🔍 **Find your computer fast** | Find a computer by name, and keep your main one first on Home. |
 | 🎨 **Original colors** | See your Mac's own colors on your TV, with no conversion. |
 | 🖥️ **Every screen at once** (Remio Pro) | Ready-made screen layouts that add and place screens for you. All your computer's screens in one picture, standing as they do on your desk, and a Windows PC's own monitor in a Workspace (Remio Host 4.3.0 or later on that PC). |
 | 🖱️ **Mouse lock for games** (Remio Pro) | With a Bluetooth mouse, look all the way around in a first-person game. |
