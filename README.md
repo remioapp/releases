@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-  <b>Remio</b> (Remio Remote Desktop, <a href="https://remio.net">remio.net</a>) is a free remote desktop app that lets you control your Mac, Windows PC or Linux computer from an iPhone, iPad, Android phone or tablet, Mac, Windows PC, Linux PC, Apple TV or Apple Vision Pro - at home or over the internet. This repository holds the official installers.
+  <b>Remio</b> (Remio Remote Desktop, <a href="https://remio.net">remio.net</a>) is a free remote desktop app that lets you control your Mac, Windows PC or Linux computer from an iPhone, iPad, Android phone or tablet, Mac, Windows PC, Linux PC, Apple TV, Android TV or Apple Vision Pro - at home or over the internet. This repository holds the official installers.
 </p>
 
 <p align="center">
   <a href="https://apps.apple.com/app/remio-remote-desktop/id6759306575"><img src="https://img.shields.io/badge/App_Store-iPhone_·_iPad_·_Mac_·_TV_·_Vision_Pro-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="Download on the App Store"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.remio.client"><img src="https://img.shields.io/badge/Google_Play-Android-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.remio.client"><img src="https://img.shields.io/badge/Google_Play-Android_·_Android_TV-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
   <a href="https://remio.net/download"><img src="https://img.shields.io/badge/Remio_Host-Mac_·_Windows_·_Linux-6C5CE7?style=for-the-badge" alt="Download Remio Host"></a>
 </p>
 
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src=".github/media/hero.webp" width="880" alt="Remio Workspace: several computers side by side on one iPad and one iPhone">
+  <img src=".github/media/hero.webp" width="880" alt="Remio: control your Mac or PC from any screen - a MacBook desktop and Remio's controls on an iPhone">
 </p>
 
 <div align="center">
@@ -82,7 +82,7 @@
 ## ✨ Why Remio
 
 - **It feels like your machine.** The remote desktop reshapes itself to your screen - live, pixel-perfect - on a virtual display sized exactly to your device, not a squeezed copy of the computer's monitor. Rotate your iPad and it follows.
-- **Several computers, one screen.** Open a Mac, a Windows PC and a Linux computer together on one iPhone or iPad, and move between them with one pointer.
+- **Several computers, one screen.** Open a Mac, a Windows PC and a Linux computer together on one iPhone, iPad, Android device, Mac, PC or TV, and move between them with one pointer.
 - **Native, everywhere.** SwiftUI on Apple, Jetpack Compose on Android, C++/WinRT on Windows, C++20 on Linux and FreeBSD. Every app is built for its own platform - no Electron.
 - **Connected in seconds.** Scan a QR code or type a six-digit code. No account, no router setup, no IT department.
 - **Close the lid. Keep working.** Stream a MacBook with its lid closed - no dummy HDMI dongle, ever - and unlock your computer from wherever you are.
@@ -93,56 +93,50 @@
   <img src=".github/media/gallery.webp" width="880" alt="Remio on iPhone, an iPad as a second display, every display around you on Apple Vision Pro, and a game with a controller on iPhone">
 </p>
 
-## 🐧 New: Remio for Linux
+## 🆕 New in Remio 4.3
 
-Open your Mac, Windows PC or another Linux computer from your Linux desktop or laptop, and work on it as if you were sitting there: its sound, its screens, your shortcuts, files both ways, and typing in your own language. Made for GNOME, KDE Plasma and other desktops, on Wayland and X11, in 18 languages. **[Get it](https://remio.net/download)** as an AppImage, .deb, .rpm or Arch package, for x86_64 and arm64.
+Remio 4.3 is the current release of every Remio app - iPhone, iPad, Mac, Windows, Android, Apple TV and Apple Vision Pro - and of Remio Host for Mac, Windows and Linux. Two apps are new.
 
-## 📺 New: Remio for Apple TV 4.3
-
-| On Apple TV | What you get |
+| New app | What you get |
 |---|---|
-| 🎛️ **Your own buttons** | Put a key combination, some text or a whole sequence on one button of the session bar, and make and press it with just the remote. Six are free; Remio Pro has no limit. |
-| 🔍 **Find your computer fast** | Find a computer by name, and keep your main one first on Home. |
-| 🎨 **Original colors** | See your Mac's own colors on your TV, with no conversion. |
-| 🖥️ **Every screen at once** (Remio Pro) | Ready-made screen layouts that add and place screens for you. All your computer's screens in one picture, standing as they do on your desk, and a Windows PC's own monitor in a Workspace (Remio Host 4.3.0 or later on that PC). |
-| 🖱️ **Mouse lock for games** (Remio Pro) | With a Bluetooth mouse, look all the way around in a first-person game. |
+| 🐧 **Remio for Linux** | Open your Mac, Windows PC or another Linux computer from your Linux desktop or laptop, and work on it as if you were sitting there: its sound, its screens, your shortcuts, files both ways, and typing in your own language. Made for GNOME, KDE Plasma and other desktops, on Wayland and X11, in 18 languages. [Get it](https://remio.net/download) as an AppImage, .deb, .rpm or Arch package, for x86_64 and arm64. |
+| 📺 **Remio for Android TV and Google TV** | Your Mac or PC on the big screen, with picture and sound. The TV remote is the mouse, you can type on screen, and a game controller, keyboard or mouse connected to the TV works on the computer. The TV can also be a second display. [How it works](https://remio.net/android-tv-remote-desktop). |
 
-<sub>Some features need the latest Remio Host on your computer.</sub>
-
-## 🆕 New in Remio Host 4.3
+### 📱 In the apps
 
 | Feature | What you get |
 |---|---|
-| 🤿 **Skydive, from your iPhone or iPad** | Write what your Mac or Windows PC should do, and Remio puts it in Skydive in ChatGPT, ready for you to send. Stop is one tap away. Needs Remio 4.3 on your iPhone or iPad. |
+| 📥 **Drop in photos and files** | Drag a photo or a file onto your computer's picture, and it lands in Downloads › Remio on that computer. On iPhone, iPad, Android, Mac, Windows, Linux and Apple Vision Pro. |
+| 🔓 **Unlock a computer in one step** | On iPhone and iPad, ask Siri or put Unlock Computer in Control Center: Remio connects, unlocks the computer with Face ID or Touch ID, and leaves it open for you. On a Mac with Touch ID, ask Siri or use Shortcuts. |
+| 🤿 **Skydive on your computers** | From your iPhone, iPad or Android device, write what your Mac or Windows PC should do, and Remio puts it in Skydive in ChatGPT, ready for you to send. Stop is one tap away. Needs ChatGPT with Skydive and Remio Host 4.3 on that computer. |
+| 🎨 **Your Mac's original colors** | See your Mac's own colors with no conversion, for photo and video work. On iPhone, iPad, Android, Apple TV and Apple Vision Pro. |
+| 🔍 **Find a computer by name** | Use the magnifier on Home, or press ⌘F on a Mac. |
+| ⌨️ **⌘ as the Windows key** | With a keyboard on your iPad, Mac or Apple Vision Pro and a Windows PC, one switch makes ⌘ the Windows key: ⌘D shows the desktop, and ⌘ alone opens Start. |
+| 📶 **Quicker on hotel Wi-Fi** | Taps and keys get through sooner on busy networks, and a second display reaches your computer directly on more of them. On iPhone, iPad and Mac, Remio goes straight through a VPN you run yourself, like WireGuard. |
+| 👆 **On iPhone and iPad** | Drag with one finger in Direct Touch and scroll with two. Keep a floating button over the picture for the keyboard, the next screen or a shortcut. Hide the Controls button, and let Auto-Correction fix common typos. |
+| 💻 **On Mac** | Picture in Picture keeps your computer's screen in a small window over your other apps, and Pin on top keeps a session in front of your other windows. |
+| 🪟 **On Windows** | 5.1 and 7.1 sound from a Mac or Linux computer, and a keyboard that opens by itself when you tap a text field on a touch screen. Remio Pro adds a full laptop keyboard, Split Keyboard and an on-screen gamepad. |
+| 🤖 **On Android** | On a Chromebook or an Android laptop, size Remio's windows freely, go full screen and use keyboard shortcuts. With Remio Pro, USB accessories plugged into your phone or tablet work on the computer you control (not on a Chromebook). |
+| 📺 **On Apple TV** | Buttons of your own on the session bar, made and pressed with just the remote: six are free, Remio Pro has no limit. Remio Pro also adds ready-made screen layouts, every screen of a computer in one picture, and mouse lock for first-person games with a Bluetooth mouse. |
+| 🥽 **On Apple Vision Pro** | Small text and icons are easier to read in a bright room, the controls stay clear over a white page, and Remio connects again on its own when Remio Host restarts on the computer. |
+
+### 🖥️ In Remio Host
+
+| Feature | What you get |
+|---|---|
 | 📶 **A steady picture on networks that lose data** | On hotel Wi-Fi or a busy network far from home, the picture keeps moving instead of stopping again and again. On Mac, Windows and Linux. |
 | 🎮 **Steam games in Apps on a Mac** | The Steam games installed on your Mac are listed below your apps, the ones you played last first. Tap one to start it. |
 | 🎨 **Your iPad as a drawing tablet for Linux** | Draw on a Linux computer with your iPad and Apple Pencil while you look at the computer's own screens. |
 | 🌈 **HDR on Linux** | While the computer's own monitor is in HDR on GNOME 50 or Sway 1.12, or newer, a device with an HDR screen shows the desktop with its real brightness and color. |
 | 🔌 **Your Android phone on a cable, on Linux** | Plug your Android phone or tablet into a Linux computer and the session goes over the USB cable. |
-| 🖥️ **One of your PC's own monitors as a display** | Windows can send a monitor plugged into it as a display of its own. It shows up on your device with a coming update of the Remio app. |
+| 🖥️ **One of your PC's own monitors as a display** | In Remio Workspace, show a monitor your Windows PC already has next to its other screens (Remio Pro). |
 | 🔒 **Connect only through Tailscale** | If you use Tailscale, a switch in Remio Host for Mac keeps the picture, sound and control of your sessions on your own Tailscale network. |
 | 🖥️ **All your PC's screens at once** | Show every screen of your Windows PC together, or go back to one, without reconnecting. |
 | 🟢 **Older NVIDIA drivers on Windows** | Remio Host now uses the graphics card with most older drivers too, such as the ones for a GeForce GTX 650 or GTX 760. |
 
-<sub>These come with Remio Host 4.3 on your computer. The Remio 4.2 apps already work with it, except where a row says otherwise.</sub>
-
-## 🆕 New in Remio 4.2
-
-| Feature | What you get |
-|---|---|
-| ✏️ **Apple Pencil and S Pen as a real pen** | Apple Pencil on iPad, and S Pen or another pen on an Android phone, foldable or tablet (Remio for Android 4.2), draw on your computer as a pen: your palm is ignored while you draw and a two-finger tap undoes; on iPad, Double Tap or Squeeze switches to the eraser. |
-| 🎨 **Your iPad or Android device as a drawing tablet** | Draw on the iPad, or on an Android phone, foldable or tablet with a pen, while you watch the computer's own screen, with a column of shortcut keys beside your hand. An iPad works with a Mac (over a USB cable or the same network); an Android device works with a Mac or a Windows PC (on the same Wi-Fi). |
-| 👥 **Shared sessions** | Up to four people in one session. Join beside someone or ask to join, see who has control, give it or take it back - every pointer carries a name. |
-| 🔁 **Switching users keeps your session** | Switch to another account on your Mac or Windows PC, or sign out, and your device follows the screen into the other account and keeps going. |
-| 🔓 **Unlock with Face ID** | Unlock your Mac from your iPhone or iPad with Face ID or Touch ID; the password stays on the computer. |
-| 👆 **Real touch on Mac** | Several fingers at once in Direct Touch, on a Mac with macOS 27.3 or later. |
-| 🎮 **Controller check** | Measure Controller checks for drift, worn sticks and triggers that do not reach the end. |
-| 🪟 **Windows that fit your second display** | Windows fit the second display you add, and Bring Windows Here in the Displays panel moves them to it. |
-| 🐧 **Every screen of your Linux computer** | Look at any screen, or all of them at once, on GNOME, KDE Plasma, Sway and Hyprland. The desktop takes your device's exact shape, your pen draws with pressure on GNOME and KDE Plasma, and a right-click on a file sends it to your device. |
-
 <sub>Some features need the latest Remio Host on your computer.</sub>
 
-Earlier: Remio Workspace - several computers side by side on one iPhone or iPad, a mouse on iPhone without AssistiveTouch, and your device as a Windows PC's webcam (4.1) · invite a friend to play with just a controller on your Windows or Linux computer, and disconnect with Siri (4.0) · invite someone to help with a code or a link (3.6) · one-tap pairing and connecting on your own network without internet (3.5) · Game mode, buttons of your own on the Control Board and up to 240 fps on the Mac and Windows apps (3.4) · each screen in its own window (3.3) · a phone, tablet, Mac, Windows PC or Apple TV as a second display (3.2).
+Earlier: Apple Pencil and S Pen as a real pen, your iPad or Android device as a drawing tablet, up to four people in one session, unlocking your computer with Face ID or Touch ID, several fingers at once on a Mac, a controller check, and every screen of your Linux computer (4.2) · Remio Workspace - several computers side by side on one iPhone or iPad, a mouse on iPhone without AssistiveTouch, and your device as a Windows PC's webcam (4.1) · invite a friend to play with just a controller on your Windows or Linux computer, and disconnect with Siri (4.0) · invite someone to help with a code or a link (3.6) · one-tap pairing and connecting on your own network without internet (3.5) · Game mode, buttons of your own on the Control Board and up to 240 fps on the Mac and Windows apps (3.4) · each screen in its own window (3.3) · a phone, tablet, Mac, Windows PC or Apple TV as a second display (3.2).
 
 <sub>Every release note, for every app: <a href="https://remio.net/changelog">remio.net/changelog</a>.</sub>
 
@@ -150,18 +144,20 @@ Earlier: Remio Workspace - several computers side by side on one iPhone or iPad,
 
 | Area | What's there |
 |---|---|
-| 👆 **Touch that makes sense** | Trackpad mode or Direct Touch · tap, two-finger right-click, pinch, press-and-drag · three-finger swipes for desktops and Mission Control · Apple Pencil and S Pen draw as a pen · keyboards, mice and trackpads just work |
+| 👆 **Touch that makes sense** | Trackpad mode or Direct Touch · tap, two-finger right-click, pinch, press-and-drag · three-finger swipes for desktops and Mission Control · several fingers at once on a Mac with macOS 27.3 or later · Apple Pencil and S Pen draw as a pen · keyboards, mice and trackpads just work |
 | 🎛️ **The Control Board** | Keyboard, zoom, volume, files, apps, displays and settings on one board - drag anything to where your thumb lives, and add buttons of your own |
-| 🖥️ **A second display** | An iPhone, iPad, Android phone or tablet, Mac, Windows PC, Linux PC or Apple TV becomes an extra screen for a Mac, Windows PC or Linux computer. It extends the desktop instead of copying it, and the first one is free |
-| 🎮 **Games** | Game mode sets up a session for playing · on a Windows or Linux computer, up to four controllers show up as real Xbox 360 or DualShock 4 controllers, with rumble · on a Mac, up to four controllers show up as real DualShock 4 controllers, with rumble · up to 240 fps on the Mac and Windows apps |
-| 🤝 **Help and play together** | Invite someone to help with a code or a link · invite a friend to play with just a controller · let others join a session and ask for control |
+| ✏️ **A drawing tablet** | Draw on your iPad, iPhone Duo or Android device with a pen while you look at the computer's own screen - with a Mac or a Windows PC, and from an iPad with a Linux computer too. Free |
+| 🖥️ **A second display** | An iPhone, iPad, Android phone or tablet, Mac, Windows PC, Linux PC, Apple TV, Android TV or Apple Vision Pro becomes an extra screen for a Mac, Windows PC or Linux computer. It extends the desktop instead of copying it, and the first one is free |
+| 🎮 **Games** | Game mode sets up a session for playing · on a Windows or Linux computer, up to four controllers show up as real Xbox 360 or DualShock 4 controllers, with rumble · on a Mac, up to four controllers show up as real DualShock 4 controllers, with rumble · start your Steam games from Apps on a Mac or Windows PC · check a controller for drift and worn sticks · up to 240 fps on the Mac, Windows and Android apps |
+| 🤝 **Help and play together** | Invite someone to help with a code or a link · invite a friend to play with just a controller · let others join a session, up to four people, and see who has control |
+| 📺 **On your TV** | Apple TV, Android TV and Google TV show your computer with picture and sound · the TV remote is the mouse · a game controller, keyboard or mouse works on the computer |
 | 🥽 **Apple Vision Pro** | Your computer in a window - move it where you like and drag a corner to resize · the Remio space puts every open display around you, in an arrangement made for the work |
 | 📱 **Built for iPhone Duo** | Fold it halfway and it's a mini laptop - your computer on top, the keyboard below the hinge |
-| 🔊 **Sound & clipboard** | Your computer's audio in sync with the picture · copy on one device, paste on the other - pictures too, with a Mac or Windows PC |
-| 🎙️ **Your device as the computer's mic and camera** | Remio Microphone and Remio Camera in every app on a Mac, Remio Camera on a Windows 11 PC - Zoom, Meet, Teams and FaceTime hear and see you through your iPhone, iPad, Android device or Mac (Remio Pro) |
-| 📁 **Files** | Send files straight to your computer - on a Mac, just drop them on the window |
-| 🌈 **HDR & 4:4:4** | HDR from a Mac with Apple silicon or a Windows PC to devices with an HDR screen · true 4:4:4 color for razor-sharp text on Mac and Windows |
-| 🙈 **Privacy at the desk** | Blank or lock the computer's screen while you work · Lock Remio with Face ID, Touch ID, your fingerprint or Windows Hello · View only · Picture in Picture · your session on the Lock Screen and in the Dynamic Island |
+| 🔊 **Sound & clipboard** | Your computer's audio in sync with the picture · 5.1 and 7.1 from a Mac or Linux computer · copy on one device, paste on the other - pictures too |
+| 🎙️ **Your device as the computer's mic and camera** | Remio Microphone and Remio Camera in every app on a Mac or Linux computer, Remio Camera on a Windows 11 PC - Zoom, Meet, Teams and FaceTime hear and see you through your iPhone, iPad, Android device or Mac (Remio Pro) |
+| 📁 **Files** | Drop photos and files onto your computer's picture, or send them from Files on the controls - free on a direct connection · with Remio Pro, also over the relay and from your computer to your device |
+| 🌈 **HDR & 4:4:4** | HDR from a Mac with Apple silicon, a Windows PC or a Linux computer to devices with an HDR screen · true 4:4:4 color for razor-sharp text on Mac, Windows, iPhone and iPad · your Mac's original colors |
+| 🙈 **Privacy at the desk** | Unlock your computer with Face ID or Touch ID - the password stays on the computer · Blank or lock the computer's screen while you work · Lock Remio with Face ID, Touch ID, your fingerprint or Windows Hello · View only · Picture in Picture · your session on the Lock Screen and in the Dynamic Island |
 
 ## 📥 Download
 
@@ -186,7 +182,8 @@ Earlier: Remio Workspace - several computers side by side on one iPhone or iPad,
 | 💻 **Mac** | [Mac App Store](https://apps.apple.com/app/remio-remote-desktop/id6759306575) | macOS 15 or later |
 | 📺 **Apple TV** | [App Store on Apple TV](https://apps.apple.com/app/remio-remote-desktop/id6759306575) | tvOS 18 or later |
 | 🥽 **Apple Vision Pro** | [App Store](https://apps.apple.com/app/remio-remote-desktop/id6759306575) | visionOS 26 or later |
-| 🤖 **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.remio.client) | Android 12 or later |
+| 🤖 **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.remio.client) | Android 12 or later · phones, tablets and Chromebooks |
+| 📺 **Android TV & Google TV** (new) | [Google Play](https://play.google.com/store/apps/details?id=com.remio.client) | Android 12 or later |
 | 🪟 **Windows** | [Microsoft Store](https://apps.microsoft.com/detail/9N2L0Z5049GC) | Windows 10 / 11 · x64 |
 | 🐧 **Linux** (new) | [AppImage · .deb · .rpm · Arch](https://remio.net/download) | Ubuntu 22.04+, Debian 12+, Fedora 36+, Arch and more · Wayland or X11 · x86_64 / arm64 |
 
@@ -214,13 +211,16 @@ Read the [Security Whitepaper](https://remio.net/security-whitepaper) · report 
 ## ❓ Questions people ask
 
 **Is Remio free?**
-Yes - Remio is free to use with no time limit, no ads and no account. Remio Pro is optional: $1.99 a month, $19.99 a year, or $99.99 once (US prices - the App Store and Google Play show your local price). Monthly and yearly start with a 7-day free trial for new subscribers. Everything that was free before Remio Pro stays free - forever.
+Yes - Remio is free to use with no time limit, no ads and no account. Remio Pro is optional: $1.99 a month, $19.99 a year, or $99.99 once (US prices - the App Store, Google Play and the Microsoft Store show your local price). Monthly and yearly start with a 7-day free trial for new subscribers. Everything that was free before Remio Pro stays free - forever.
 
 **Can I control my PC from my phone?**
 Yes - from an iPhone or Android phone you can control a Windows 11 or 10 PC (Home included), a Mac or a Linux computer, with touch, a trackpad mode, a keyboard, a mouse or a game controller.
 
+**Can I use my computer on my TV?**
+Yes - Remio has its own apps for Apple TV and for Android TV and Google TV. The TV remote works as the mouse, a game controller, keyboard or mouse works on the computer, and the TV can also be a second display.
+
 **Can I see several computers at once?**
-Yes - Remio Workspace opens several computers side by side on one iPhone or iPad, up to four screens at once, and you move between them with one pointer.
+Yes - Remio Workspace opens several computers side by side on one iPhone, iPad, Android device, Mac, PC or TV, up to four screens at once, and you move between them with one pointer.
 
 **Does Remio work on a different network or over the internet?**
 Yes - at home, at work or on cellular, without opening ports on your router. The connection is direct whenever possible and uses an encrypted relay only when your network demands it.
@@ -229,10 +229,10 @@ Yes - at home, at work or on cellular, without opening ports on your router. The
 No - you pair by scanning the computer's QR code or typing its Device ID and six-digit PIN. An account is only needed to see your computers on all your devices or to subscribe to Remio Pro.
 
 **Can I use my iPad or Android tablet as a second monitor for Windows?**
-Yes - an iPhone, iPad, Android phone or tablet, Mac, Windows PC, Linux PC or Apple TV can be an extra display for a Mac, Windows PC or Linux computer. It extends the desktop instead of copying it, and the first extra display is free.
+Yes - an iPhone, iPad, Android phone or tablet, Mac, Windows PC, Linux PC, Apple TV, Android TV or Apple Vision Pro can be an extra display for a Mac, Windows PC or Linux computer. It extends the desktop instead of copying it, and the first extra display is free.
 
 **Can I play PC games with Remio?**
-Yes - Game mode sets up a session for playing, and on a Windows or Linux computer up to four controllers show up as real Xbox 360 or DualShock 4 controllers, with rumble. On a Mac they show up as real DualShock 4 controllers. The Mac and Windows apps go up to 240 fps on fast screens.
+Yes - Game mode sets up a session for playing, and on a Windows or Linux computer up to four controllers show up as real Xbox 360 or DualShock 4 controllers, with rumble. On a Mac they show up as real DualShock 4 controllers. The Mac, Windows and Android apps go up to 240 fps on fast screens.
 
 **Does Remio work on Apple Vision Pro?**
 Yes - your computer opens in a window you can move and resize, and the Remio space puts every open display around you. Apple Vision Pro can also be an extra screen for a Mac, a Windows PC or a Linux computer.
@@ -244,7 +244,7 @@ Yes - video, audio, input, clipboard and files are end-to-end encrypted, and you
 Yes - turn on "Keep awake with lid closed" in Remio Host on a Mac with Apple silicon, and keep working with the lid shut. No dummy HDMI plug.
 
 **Which devices does Remio support?**
-You can control from iPhone, iPad, Android (12 or later), Mac, Windows 10/11, Linux (Ubuntu 22.04 or newer, Fedora, Arch and more), Apple TV and Apple Vision Pro. The computer you control can run macOS 15 or later (Apple silicon), Windows 10/11, Linux (X11 or Wayland), Raspberry Pi OS, FreeBSD 14 or Android 14 or later.
+You can control from iPhone, iPad, Android (12 or later), Mac, Windows 10/11, Linux (Ubuntu 22.04 or newer, Fedora, Arch and more), Apple TV, Android TV, Google TV and Apple Vision Pro. The computer you control can run macOS 15 or later (Apple silicon), Windows 10/11, Linux (X11 or Wayland), Raspberry Pi OS, FreeBSD 14 or Android 14 or later.
 
 ## 🔗 Links
 
