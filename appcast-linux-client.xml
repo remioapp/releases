@@ -5,6 +5,22 @@
         <link>https://remio.net</link>
         <language>en</language>
         <item>
+            <title>Version 4.3.1 (x86_64)</title>
+            <sparkle:version>4.3.1</sparkle:version>
+            <pubDate>Mon, 28 Dec 2026 07:24:23 +0000</pubDate>
+            <enclosure url="https://github.com/remioapp/releases/releases/download/v4.3.1-linux-client/Remio-4.3.1-linux-x86_64.AppImage"
+                sparkle:version="4.3.1" sparkle:os="linux" sparkle:arch="x86_64" sparkle:edSignature="9isQx+43EfgZY2rt6p9Sn0UMfdyZsaQQKx0Vjo2isHY72ujXnLmD13qERGmMh+OrzW2A7fRZR2VlW/gESty0BA=="
+                length="62659064" type="application/octet-stream" />
+        </item>
+        <item>
+            <title>Version 4.3.1 (aarch64)</title>
+            <sparkle:version>4.3.1</sparkle:version>
+            <pubDate>Mon, 28 Dec 2026 07:24:23 +0000</pubDate>
+            <enclosure url="https://github.com/remioapp/releases/releases/download/v4.3.1-linux-client/Remio-4.3.1-linux-aarch64.AppImage"
+                sparkle:version="4.3.1" sparkle:os="linux" sparkle:arch="aarch64" sparkle:edSignature="hUJpEJQj9kQIAS/jqIswjXikWl6G46/KS96J7gv3kAOTtYghEclseNuV9z3Closs9uz4VqEuXgeQfPJHJwhOAA=="
+                length="59456008" type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 4.3.0 (x86_64)</title>
             <sparkle:version>4.3.0</sparkle:version>
             <pubDate>Sat, 26 Dec 2026 07:56:20 +0000</pubDate>
