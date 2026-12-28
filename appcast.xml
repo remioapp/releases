@@ -4,6 +4,53 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.3.1</title>
+            <sparkle:version>2612282002</sparkle:version>
+            <sparkle:shortVersionString>4.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.3.1</h2>
+                <ul>
+                    <li>Turn off the screen picture in your computer list - Your devices show a small picture of this Mac's screen in their list of computers. A new switch in Settings stops Remio Host from taking it and deletes the one that was stored. It works without a Remio account too. If you signed out of Remio on this Mac, the stored picture is deleted once you sign in again. It stays on unless you turn it off.</li>
+                    <li>Fixed Vietnamese typed on a hardware keyboard arriving as tooi ddang - With an iPhone, iPad or another Mac set to Vietnamese, a Mac that has no Vietnamese typing of its own now types tôi đang in your text. It needs a Remio app newer than 4.2.12 on an iPhone or iPad, and newer than 4.3.0 on a Mac. If your Mac has Telex, EVKey or another Vietnamese keyboard, it keeps making the words itself. Terminal apps, code editors with a terminal, address bars and password boxes still get each key as you press it.</li>
+                    <li>Fixed shortcut buttons not reaching apps that wait for their own shortcut - A shortcut on a button you made, on the Floating button or on a finger gesture now also starts apps such as Wispr Flow, as it already did from the keyboard on your device. This Mac needs macOS 26 or later.</li>
+                    <li>Fixed a connection ending without a picture on a Mac that is slow to start it - Remio Host gave up after a few seconds, while your device was still waiting, and stopped sharing. It now keeps trying for as long as your device waits.</li>
+                    <li>Fixed some Macs signing you out again and again when a device connected - On a few Macs, macOS can get stuck while it makes the screen for your device, then closes your apps and asks you to sign in. When that has happened twice in a row, Remio Host shows this Mac's own screen instead, if it has one, and the Connect page says why.</li>
+                    <li>Fixed a key getting lost after two quick spaces with Telex on - With one of Apple's Vietnamese keyboards on this Mac, a 1 #4 came out as a 1. 4. Every key now arrives, and a real double space still makes a period.</li>
+                    <li>Fixed typing into Skydive landing in the ChatGPT chat behind it - What you type on your device now goes into Skydive's bar, emoji and Vietnamese included. When a password box opens, or you open another app from Remio, your typing goes there instead, until you tap Skydive's bar again.</li>
+                    <li>Fixed a long wait when you come straight back to a session you just left - Your Mac used to put its own screen back and then set yours up all over again, and on a busy Mac that could take ten seconds. Your screen now stays where it was when you are already on your way back, and the picture returns sooner.</li>
+                    <li>Fixed clicks at the very bottom or right edge of this Mac's screen doing nothing - With the pointer pushed all the way down onto the Dock, or right onto a scroll bar, a click from your other device now does what it should.</li>
+                    <li>Fixed your session being taken over without a question - When the device using this Mac lost its connection to Remio for a moment, this Mac showed as Ready on your other devices, and one tap there ended the session. They now show who is using it, and ask first.</li>
+                    <li>Fixed arrows pointing the wrong way in Arabic - Rows that open a page, Back, and the first steps after you install Remio Host now point the way you read.</li>
+                    <li>Fixed menus and the Dock not answering your clicks for a whole session - On a Mac with its own monitor, connecting while that monitor was asleep could leave the menu bar on a screen nobody sees, until you restarted the Mac. Remio Host now notices within seconds and brings everything back to the screen on your device. The picture pauses for a moment while it does.</li>
+                    <li>Fixed a fifth person not being told that a session is full - Asking to join a session that already has four people only offered to take it over. The card now says the session is full.</li>
+                    <li>Fixed extra screens changing places by themselves - Turning All screens at once on or off could send a screen back to an old place, or over to the other side, and your next session started that way too. Every screen now stays where you put it.</li>
+                    <li>Fixed Real touch landing in the wrong place on a MacBook - At a resolution that does not fill the whole screen, such as 1512 × 945 or 800 × 600, your finger touched above or beside the spot you tapped. It now lands exactly where you tap.</li>
+                    <li>Fixed sessions staying on the relay, and second displays finding no direct path, behind some home routers - Devices on mobile data, or in a hotel or an office, now reach this Mac directly far more often. They need the latest Remio app.</li>
+                    <li>Fixed a "Remio Host quit unexpectedly" message that could still appear when Remio Host restarted itself - It now comes back without leaving that message on your Mac's screen.</li>
+                    <li>Fixed "That computer couldn't start its video encoder" showing on your device right after Remio Host restarted itself - The Mac was fine and only needed another second. Your device now waits that second and the picture comes back by itself.</li>
+                    <li>Fixed trying again after that message sometimes ending without a picture - Your device could then blame this Mac's screen permission, although nothing was wrong with it. Remio Host now starts its video encoder afresh when you try again.</li>
+                    <li>Fixed connecting right after signing in on this Mac ending with "That computer has no desktop to show" - The picture was already on its way, and now it arrives the first time.</li>
+                    <li>Fixed this Mac taking up to a minute to come online after Remio Host starts in mainland China - It waited for a Google service that can't be reached there. It is now online right away.</li>
+                    <li>Fixed the person watching a shared session ending up in control - When this Mac lost contact for about half a minute, the device that came back first took over, and the person in control was told somebody else had the session. Everyone now comes back to the place they had.</li>
+                    <li>Fixed Stop sharing and Disconnect not answering your own device beside a guest - When a guest had the session and you took control from your device next to them, you could not press these buttons on this Mac. Now you can.</li>
+                    <li>Fixed your device connecting twice when it comes back after losing its network - It showed the picture, dropped it and connected again. It now connects once.</li>
+                    <li>Fixed one big folder failing every file you send after it - While this Mac packed the folder, or after you cancelled it, the next files stopped one by one. They now arrive.</li>
+                    <li>Fixed the keyboard staying down when you open Spotlight from the menu bar - Your device's keyboard now comes up as soon as the search box is there, even while the app in front has stopped responding.</li>
+                    <li>Fixed the keyboard covering the picture when you switch to a chat app whose window is taller than the screen - Your Mac now says where the message box is even when it is past the edge or behind the Dock, so the keyboard waits until you tap the part you see. Needs the latest Remio app on your iPhone, iPad, Android phone, tablet or TV.</li>
+                    <li>Fixed file names coming apart on Windows - A file you send from this Mac now has the same Korean or accented name there as here, and the names inside a folder no longer turn into strange characters.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Mon, 28 Dec 2026 20:25:06 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.1/Remio-Host-4.3.1-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="sEC1DCx4gL/tGwdv5C22zD1Cv9jw3CoOcC2dvIt+0CYu71KBG3kHVQM8MNCIvTv5Vbr3614RetZKD0NheBxIDg=="
+                length="33272900"
+            />
+        </item>
+        <item>
             <title>Version 4.3.0</title>
             <sparkle:version>2612251802</sparkle:version>
             <sparkle:shortVersionString>4.3.0</sparkle:shortVersionString>
