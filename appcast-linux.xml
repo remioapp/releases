@@ -7,6 +7,61 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.3.3</title>
+            <sparkle:version>4.3.3</sparkle:version>
+            <pubDate>Mon, 28 Dec 2026 06:37:50 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.3.3</h2>
+                <p>Puts the graphics card of Debian and openSUSE computers to work, shows their desktop from the AppImage too, and keeps your session going when a KDE Plasma computer locks or unlocks.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.3-linux/Remio-Host-4.3.3-linux-x86_64.AppImage"
+                sparkle:version="4.3.3"
+                sparkle:os="linux"
+                sparkle:arch="x86_64"
+                sparkle:edSignature="ZfxwbSUWG2KPoMsxVQznPzXvJfs0TVZ5mAgu4oZFij5whSCyJaWW9t82i6Jf/S35Z9rbSJ9mHopPP7UL4YA/Dw=="
+                length="57879032"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.3.3 (aarch64)</title>
+            <sparkle:version>4.3.3</sparkle:version>
+            <pubDate>Mon, 28 Dec 2026 06:37:50 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.3.3</h2>
+                <p>Puts the graphics card of Debian and openSUSE computers to work, shows their desktop from the AppImage too, and keeps your session going when a KDE Plasma computer locks or unlocks.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.3-linux/Remio-Host-4.3.3-linux-aarch64.AppImage"
+                sparkle:version="4.3.3"
+                sparkle:os="linux"
+                sparkle:arch="aarch64"
+                sparkle:edSignature="rMj7BFPVrIxg7DPZ9yXDeMBL/jBsh52zXIcHxdHAwMdzlzRkoMDm+Bpuaq1YDMNuXfQ3v1fa6DH2ZEcUSFQ/DQ=="
+                length="74549768"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.3.3 (armhf)</title>
+            <sparkle:version>4.3.3</sparkle:version>
+            <pubDate>Mon, 28 Dec 2026 06:37:50 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.3.3</h2>
+                <p>Puts the graphics card of Debian and openSUSE computers to work, shows their desktop from the AppImage too, and keeps your session going when a KDE Plasma computer locks or unlocks.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.3-linux/Remio-Host-4.3.3-linux-armhf.AppImage"
+                sparkle:version="4.3.3"
+                sparkle:os="linux"
+                sparkle:arch="armhf"
+                sparkle:edSignature="/kkbApxzjbXCCXKSH6zmmgQnAd6cZ8qAqjyjWOl6ODRu6tti4okDCWCTLO0tBZMKg9NDsQXqzvp2b1hFZ+oJBg=="
+                length="74939780"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.3.2</title>
             <sparkle:version>4.3.2</sparkle:version>
             <pubDate>Mon, 28 Dec 2026 02:17:01 +0000</pubDate>
