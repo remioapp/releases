@@ -7,6 +7,61 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.3.2</title>
+            <sparkle:version>4.3.2</sparkle:version>
+            <pubDate>Mon, 28 Dec 2026 02:17:01 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.3.2</h2>
+                <p>On KDE Plasma, a screen that goes off just as your device connects no longer keeps devices out, and a screen you plug in while connected joins the picture.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.2-linux/Remio-Host-4.3.2-linux-x86_64.AppImage"
+                sparkle:version="4.3.2"
+                sparkle:os="linux"
+                sparkle:arch="x86_64"
+                sparkle:edSignature="mJ6k/CsLxRL03sY2d34oPO5vhgN80OCbwnhkYgnzc6ae9827ufwS936ECy4ubmot0FId5qTgyJy39L1Q22bWDQ=="
+                length="57891320"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.3.2 (aarch64)</title>
+            <sparkle:version>4.3.2</sparkle:version>
+            <pubDate>Mon, 28 Dec 2026 02:17:01 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.3.2</h2>
+                <p>On KDE Plasma, a screen that goes off just as your device connects no longer keeps devices out, and a screen you plug in while connected joins the picture.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.2-linux/Remio-Host-4.3.2-linux-aarch64.AppImage"
+                sparkle:version="4.3.2"
+                sparkle:os="linux"
+                sparkle:arch="aarch64"
+                sparkle:edSignature="qMG+3f8hxNJsuqIT96SmTRLbJVX1Zn38DSKN6Z7zxe2y35x+B7umzd6DAAjkF4sscDkHsozUXSQowBG7+UYbCg=="
+                length="74533384"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.3.2 (armhf)</title>
+            <sparkle:version>4.3.2</sparkle:version>
+            <pubDate>Mon, 28 Dec 2026 02:17:01 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.3.2</h2>
+                <p>On KDE Plasma, a screen that goes off just as your device connects no longer keeps devices out, and a screen you plug in while connected joins the picture.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.2-linux/Remio-Host-4.3.2-linux-armhf.AppImage"
+                sparkle:version="4.3.2"
+                sparkle:os="linux"
+                sparkle:arch="armhf"
+                sparkle:edSignature="FCc+cL4m+b1K4DuK+AlffKv92WPcJdft/VdM3wsTZPRF3T1I/s3+qnw+ivFqw80/MKDJwjXf6uUzRQ+h6oPfDg=="
+                length="74923396"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.3.1</title>
             <sparkle:version>4.3.1</sparkle:version>
             <pubDate>Sun, 27 Dec 2026 20:28:51 +0000</pubDate>
