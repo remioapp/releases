@@ -4,6 +4,43 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.3.2</title>
+            <sparkle:version>2612291349</sparkle:version>
+            <sparkle:shortVersionString>4.3.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <h2>What's New in 4.3.2</h2>
+                <ul>
+                    <li>Monitors come back on more reliably after a session on some Macs - Once menus and the Dock had opened on a screen nobody sees, Remio Host turned this Mac's screens off in a different way in every session from then on, and a few monitors often stayed dark afterwards. It now goes back to its usual way after a day.</li>
+                    <li>Fixed the keyboard and mouse stopping while the picture went on - Right after a lost connection came back, this Mac could wait up to a minute for its own network service before it took another click or key. It no longer waits for it.</li>
+                    <li>Fixed Help opening two different pages - The button in the window now opens the same help center as the Help menu.</li>
+                    <li>Fixed the Reset permission question saying a running session would stop - Resetting a permission ends no session.</li>
+                    <li>Fixed Block promising that a device on your account has to scan again - A device paired with the code and signed in to your account comes back by itself. Remio Host now says so and how to make the block stick, and offers Remove from the account for it too.</li>
+                    <li>Fixed the screen saver staying up while you moved the pointer - Moving the pointer, scrolling or clicking from your device now ends this Mac's screen saver, as its own mouse does.</li>
+                    <li>Fixed sessions leaving your network for a moment while Only this network is on - The first second of a session could still pass through Remio's relay on the internet. Everything now stays on your network from the start, and a session that is on the relay when you turn the switch on comes back over your network by itself.</li>
+                    <li>Fixed being asked to take over from a device that never got in - A phone that lost its network, or whose app was closed, just as it was connecting kept this Mac in use for up to a minute. After 10 seconds this Mac is free again, and an iPhone, iPad, Mac or Android device connects without that question.</li>
+                    <li>Fixed being asked to take over when nobody was connected - A Mac that froze or slept for about a minute could come back holding a session for a device that had already given up, and for up to a minute every other device was asked to take over. It now serves only the devices that are still there.</li>
+                    <li>Fixed a long wait when you try again right away on a MacBook with its lid closed - If your last try ended because there was no screen to show, with the lid closed and the charger out, trying again in the next 20 seconds or so used to take about 15 seconds to tell you the same, and sometimes never did. Your device now tells you within a few seconds to open the lid or plug the Mac in.</li>
+                    <li>Fixed the first-time note going by unseen on a MacBook with its lid closed - The first time a device controls your Mac, a note says who is in control and how to take the Mac back. It came up once, under the closed lid, for nobody. It now waits for a time the lid is open or a monitor is on.</li>
+                    <li>Fixed a blocked device still getting in - After you blocked a device that is signed in to your account, it could go on opening a further screen of this Mac for a while. It is now turned away from that moment.</li>
+                    <li>Fixed a blocked device coming back by itself - After you blocked a device that is signed in to your account, opening Remio Host again was enough to let it back in. It now stays out until Remio is opened on that device again, or you pair it with the code. To keep it out, turn off Pair devices on this account automatically.</li>
+                    <li>Fixed a device staying on your account after you removed it while this Mac was offline - If you quit Remio Host before the network came back, the removal was only sent once you pressed Retry. It now goes through by itself the next time Remio Host opens.</li>
+                    <li>Fixed a blocked device still being able to put this Mac to sleep - A device signed in to your account that you had blocked could still put this Mac to sleep, restart it or shut it down, and see how busy it was. It no longer can.</li>
+                    <li>Fixed devices on your account getting in while Pair devices on this account automatically is off - This Mac went on adding them, and let blocked ones back in. With it off, every new device now needs the code. Devices you already use keep working.</li>
+                    <li>Fixed a switch on the Devices page that did nothing while Only this network is on - Pair devices on this account automatically still looked on and could be pressed, although your devices then pair by choosing this Mac on the same network. It is now greyed out until you turn Only this network off, and your choice is kept.</li>
+                    <li>Fixed a second display with no picture on some phones and tablets - A device that plays video up to Full HD, such as a Galaxy A23 or a Galaxy Tab A9+, could be sent a larger picture than it can show. The picture now always fits the device.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Tue, 29 Dec 2026 16:45:24 +0700</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.2/Remio-Host-4.3.2-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="PeJ1D+N/fGYciZ3ctlMiYpjixdDnngY/xFULKTNVTRBxE8ubyfvkn/Ywgx2jCtfjJ8vCRknY8hNO5oXUFhM3Cg=="
+                length="33343161"
+            />
+        </item>
+        <item>
             <title>Version 4.3.1</title>
             <sparkle:version>2612282002</sparkle:version>
             <sparkle:shortVersionString>4.3.1</sparkle:shortVersionString>
