@@ -130,6 +130,7 @@ Remio 4.3 is the current release of every Remio app - iPhone, iPad, Mac, Windows
 | 🌈 **HDR on Linux** | While the computer's own monitor is in HDR on GNOME 50 or Sway 1.12, or newer, a device with an HDR screen shows the desktop with its real brightness and color. |
 | 🔌 **Your Android phone on a cable, on Linux** | Plug your Android phone or tablet into a Linux computer and the session goes over the USB cable. |
 | 🖥️ **One of your PC's own monitors as a display** | In Remio Workspace, show a monitor your Windows PC already has next to its other screens (Remio Pro). |
+| 🖼️ **No picture of your screen in the computer list** | Your devices show a small picture of each computer in their list. One switch in Remio Host stops it and deletes the stored one. On Mac and Linux. |
 | 🔒 **Connect only through Tailscale** | If you use Tailscale, a switch in Remio Host for Mac keeps the picture, sound and control of your sessions on your own Tailscale network. |
 | 🖥️ **All your PC's screens at once** | Show every screen of your Windows PC together, or go back to one, without reconnecting. |
 | 🟢 **Older NVIDIA drivers on Windows** | Remio Host now uses the graphics card with most older drivers too, such as the ones for a GeForce GTX 650 or GTX 760. |
