@@ -7,6 +7,61 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.3.4</title>
+            <sparkle:version>4.3.4</sparkle:version>
+            <pubDate>Wed, 30 Dec 2026 20:56:43 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.3.4</h2>
+                <p>Turn off the picture of this computer's screen in your computer list, use Remio Host in Ukrainian, Polish or Romanian, and get a picture on computers whose graphics card refused your device's screen size. Taking over, locked computers and blocked devices are more dependable too.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.4-linux/Remio-Host-4.3.4-linux-x86_64.AppImage"
+                sparkle:version="4.3.4"
+                sparkle:os="linux"
+                sparkle:arch="x86_64"
+                sparkle:edSignature="nUgtfQ6iRFy54VGvliZMJNTeJmf434L4+zlt3OoQeNk8rDZMVvtRGC9GVN+8o4tWDzK5+0oO63VkW6mVMTaXCQ=="
+                length="58665464"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.3.4 (aarch64)</title>
+            <sparkle:version>4.3.4</sparkle:version>
+            <pubDate>Wed, 30 Dec 2026 20:56:43 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.3.4</h2>
+                <p>Turn off the picture of this computer's screen in your computer list, use Remio Host in Ukrainian, Polish or Romanian, and get a picture on computers whose graphics card refused your device's screen size. Taking over, locked computers and blocked devices are more dependable too.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.4-linux/Remio-Host-4.3.4-linux-aarch64.AppImage"
+                sparkle:version="4.3.4"
+                sparkle:os="linux"
+                sparkle:arch="aarch64"
+                sparkle:edSignature="isgezwRFm4wi99GhXf7WWKy5zFe3osIJ2zfiso9o60MZwrffayUJqs/cJ1xVdNcXTKbGyxaVDcODzSN6/mz8BQ=="
+                length="75291144"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
+            <title>Version 4.3.4 (armhf)</title>
+            <sparkle:version>4.3.4</sparkle:version>
+            <pubDate>Wed, 30 Dec 2026 20:56:43 +0000</pubDate>
+            <description><![CDATA[
+                <h2>Remio Host for Linux 4.3.4</h2>
+                <p>Turn off the picture of this computer's screen in your computer list, use Remio Host in Ukrainian, Polish or Romanian, and get a picture on computers whose graphics card refused your device's screen size. Taking over, locked computers and blocked devices are more dependable too.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.4-linux/Remio-Host-4.3.4-linux-armhf.AppImage"
+                sparkle:version="4.3.4"
+                sparkle:os="linux"
+                sparkle:arch="armhf"
+                sparkle:edSignature="yp73L8GIa2nKlb14YnK0VebxaapZMOTnEmlWLZLu7Xq/c6gEawE9F5QPi/0+XWX/CsSwO4uGrlFNmEJexwy6Cg=="
+                length="75627908"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.3.3</title>
             <sparkle:version>4.3.3</sparkle:version>
             <pubDate>Mon, 28 Dec 2026 06:37:50 +0000</pubDate>
