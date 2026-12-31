@@ -95,7 +95,7 @@
 
 ## 🆕 New in Remio 4.3
 
-Remio 4.3 is the current release of every Remio app - iPhone, iPad, Mac, Windows, Android, Apple TV and Apple Vision Pro - and of Remio Host for Mac, Windows and Linux. Two apps are new.
+Remio 4.3 is the current release of every Remio app - iPhone, iPad, Mac, Windows, Android, Apple TV and Apple Vision Pro - and of Remio Host for Mac, Windows, Linux and Android. Two apps are new.
 
 | New app | What you get |
 |---|---|
