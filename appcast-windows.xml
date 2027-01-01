@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.3.3</title>
+            <sparkle:version>4.3.3</sparkle:version>
+            <sparkle:shortVersionString>4.3.3</sparkle:shortVersionString>
+            <pubDate>Fri, 01 Jan 2027 10:11:46 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Host 4.3.3</h2>
+                <p>Remio Host 4.3.3 brings your device's microphone to calls on this PC, lets you hear a PC that has no speakers, brings the desktop up at your device's scale from the first moment, and makes second displays, taking over and shared sessions more dependable.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.3-win/Remio-Host-Windows-x64-Setup.exe"
+                sparkle:version="4.3.3"
+                sparkle:shortVersionString="4.3.3"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS"
+                sparkle:edSignature="W4TNL1Sh1kxEwiaY48fbrQEJYts8N9Pt8EhR4IGnUZUIlrMCcVgi4PgpK+CFyBmTaXtrxQEsSztv/no8vmYbCA=="
+                length="36584904"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.3.2</title>
             <sparkle:version>4.3.2</sparkle:version>
             <sparkle:shortVersionString>4.3.2</sparkle:shortVersionString>
