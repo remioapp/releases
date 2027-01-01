@@ -4,8 +4,67 @@
         <title>Remio Host Updates</title>
         <language>en</language>
         <item>
+            <title>Version 4.3.3</title>
+            <sparkle:version>2701011711</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2701011711</sparkle:ignoreSkippedUpgradesBelowVersion>
+            <sparkle:shortVersionString>4.3.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+                <style>[data-sparkle-version] { display: none } .sparkle-installed-version { display: block }</style>
+                <p data-sparkle-version="2611281429">If Remio Host closes while you type your password, download the installer from <a href="https://remio.net/download">remio.net/download</a> instead.</p>
+                <p data-sparkle-version="2611300844">If Remio Host closes while you type your password, download the installer from <a href="https://remio.net/download">remio.net/download</a> instead.</p>
+                <h2>What's New in 4.3.3</h2>
+                <ul>
+                    <li>Remio Host in Ukrainian, Polish and Romanian - The window, its messages and what your device reads from this Mac now come in these three languages too. Remio Host follows the language of your Mac, or you pick one in Settings.</li>
+                    <li>Let people on your call hear this Mac - Speaking into a call through Remio Microphone? Turn on Share this Mac's sound in calls in Settings, and everyone on the call also hears the video, lesson or music playing on this Mac, together with your voice. No administrator password, nothing more to install. Play it in a different app or browser than the call, and if people hear their own voice come back, turn the switch off while they talk.</li>
+                    <li>Quicker start on some MacBooks whose screen is off - On a locked MacBook Air or 14-inch MacBook Pro with the M3 chip, the picture could take about five seconds and then show the MacBook's own screen instead of one that fits your device. Remio Host now lets that screen wake up first.</li>
+                    <li>Direct connections more often - Behind some routers, the same two places connected directly one time and through Remio's relay server the next. With the latest Remio on your device, this Mac now has one more way to connect directly, so you stay off the relay more often, with less delay.</li>
+                    <li>Fixed unlocking this Mac with Face ID or Touch ID failing when its password box was not selected - Most often right after a session ended with the Mac still locked. Remio Host now selects it for you.</li>
+                    <li>Fixed animated pointers standing still on your device - The wait and busy pointers and Mousecape cursors now move there as on this Mac (with the latest Remio on that device).</li>
+                    <li>Fixed devices saying "Restoring video…" while this Mac's screen is only asleep - With a newer Remio, they now say the screen is off, and a click or a key wakes it.</li>
+                    <li>Fixed Share usage statistics off not stopping everything - With the switch off, Remio Host no longer sends how you use it anywhere. Crash reports are still sent.</li>
+                    <li>Fixed devices of an account you signed out of being listed under your new email - They now sit under Trusted through the account you signed out of. If you changed accounts before this update, they move there once this Mac is online. They can still connect until you block them.</li>
+                    <li>Fixed your device saying this Mac's screen is off on purpose when the Mac has no monitor - There is no screen to turn off, so with the latest Remio on that device the card no longer comes up the first time you connect.</li>
+                    <li>Fixed Computer Is Locked showing while only the screen saver was running - On a Mac that asks for no password after its screen saver, your device no longer tells you to unlock it, and copied text and files keep going both ways. Click, move or scroll and the screen saver ends.</li>
+                    <li>Fixed a Mac left unlocked when its screen saver was running - Pressing Lock on your device, or a session ending with Lock when session ends on, did nothing if the screen saver asks for no password: Remio Host took the Mac for locked already. It now locks it.</li>
+                    <li>Fixed your device saying this Mac is locked when macOS did not lock it - Pressing Lock on a card now waits for the Mac's answer, usually well under a second, and tells you when the Mac is still open.</li>
+                    <li>Fixed Remio Host standing still for seconds at a time on a busy Mac - Since 4.3.1 it paused whenever any app opened or closed, so on a Mac where apps come and go all the time it could hang again and again. It no longer pauses.</li>
+                    <li>Fixed not being able to reach a Mac that has run out of memory - When memory runs out, macOS pauses apps one after another, and Remio Host was one of them: your device said the computer was offline, sometimes for hours. It now keeps running, so you can connect and close what fills the memory.</li>
+                    <li>Fixed Remio Host closing by itself when a VPN or proxy app on this Mac stops answering - This could happen where Google is blocked, such as mainland China. It now stays open and tries again.</li>
+                    <li>Fixed a device on your account being told that this Mac didn't answer - When this Mac could not reach your account for a moment, the device waited 15 seconds and then gave the wrong reason, and it could be turned away again right after the account was back. Remio Host now asks a second time, and if that fails too, the device says in about 10 seconds that this Mac could not check the account. Paired devices never needed the check.</li>
+                    <li>Fixed the display scale list losing choices on Remio for Linux - After you picked 100 %, only some of the other scales were still offered. The list now stays whole, as in Remio for Windows.</li>
+                    <li>Fixed this Mac's desktop changing between two sizes over and over - With a display scale of 125 %, 150 % or 175 %, a small window or a larger Screen Size in Remio for Windows or Linux could set it off. The desktop now settles on one size.</li>
+                    <li>Fixed a blocked device getting back in when somebody only opened Remio on it - It now stays out until somebody signs in to your account on it again. That device needs the latest Remio too.</li>
+                    <li>Fixed a blocked or removed device still getting new pictures of this Mac's screen - Its list of computers went on showing a fresh picture of your desktop after every session of another device. It no longer gets one. Your other devices keep their picture and stay paired.</li>
+                    <li>Fixed Arabic sentences that begin with a computer's name or an English word reading in the wrong order - They now start on the right, with the full stop at the end.</li>
+                    <li>Fixed the rest of a pen stroke not being drawn when the network hesitates - The stroke goes on as soon as the network is back.</li>
+                    <li>Fixed somebody who is gone staying in control of a shared session - When their app closed or their network went away while they were connected through the relay server, they could still show as here, and hold control, for minutes. They now leave after about 15 seconds, and their place is kept for a while in case they come back.</li>
+                    <li>Fixed a device with its own Direct connection port staying on Remio's relay server - If your router sends that port to another computer, for example one you replaced, everything went through the relay server, with more delay. This Mac now asks the router for a port for that connection too, so your device connects directly.</li>
+                    <li>Fixed a session breaking off a few seconds after it began, most often just as this Mac was unlocked - Remio Host could close by itself at that moment. It now stays open and your session goes on.</li>
+                    <li>Fixed this Mac being out of reach for about a minute when macOS was slow to answer about its network - Remio Host stood still until it was started again. It no longer waits for that answer.</li>
+                    <li>Fixed clicks and keys waiting for seconds while ChatGPT with Skydive is busy on this Mac - Remio Host asked Skydive where your typing should go and waited for its answer, and everything else you did waited too. It now asks far less and no longer waits for long.</li>
+                    <li>Fixed the picture and the controls stopping for a few seconds as a session starts - On some Macs, closing a connection to Remio's relay server that was no longer needed held up everything else.</li>
+                    <li>Fixed your typing going on into Skydive's bar after you tapped another app - On a phone or a tablet, a tap beside a bar that floats above other apps, Skydive's or a launcher's, now brings the keyboard to the app you tapped.</li>
+                    <li>Fixed the screen going back to the old device right after you took over - If this Mac had to change the video format at that very moment, the device before you could take the screen back by itself, and then neither showed a picture. The one you just connected keeps it now.</li>
+                    <li>Fixed parts of the window staying in the old language after you changed it - The window's title and the times on the Devices page now follow at once, and long device names there wrap instead of being cut.</li>
+                    <li>Fixed devices on your account showing up late after this Mac slept or changed networks - For up to an hour, a device you signed in to, renamed or removed elsewhere could be missing or out of date in Remio Host. It now shows right away.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 01 Jan 2027 10:16:49 +0000</pubDate>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.3/Remio-Host-4.3.3-mac.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="iBLw7r3m5e9z5kSUHw8Xj7tGYtnVylcoaiN1VpSENfGpNpcp3Hvox1jQY1DFxemIFV268fR1Lk8MyGyVujBvAw=="
+                length="34704473"
+            />
+        </item>
+        <item>
             <title>Version 4.3.2</title>
             <sparkle:version>2612291349</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612291349</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.3.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -43,6 +102,8 @@
         <item>
             <title>Version 4.3.1</title>
             <sparkle:version>2612282002</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612282002</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -90,6 +151,8 @@
         <item>
             <title>Version 4.3.0</title>
             <sparkle:version>2612251802</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612251802</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -164,6 +227,8 @@
         <item>
             <title>Version 4.2.16</title>
             <sparkle:version>2612231955</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612231955</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.16</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -204,6 +269,8 @@
         <item>
             <title>Version 4.2.15</title>
             <sparkle:version>2612212222</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612212222</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.15</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -225,6 +292,8 @@
         <item>
             <title>Version 4.2.14</title>
             <sparkle:version>2612212132</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612212132</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -251,6 +320,8 @@
         <item>
             <title>Version 4.2.13</title>
             <sparkle:version>2612211856</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612211856</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.13</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -272,6 +343,8 @@
         <item>
             <title>Version 4.2.12</title>
             <sparkle:version>2612201400</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612201400</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -293,6 +366,8 @@
         <item>
             <title>Version 4.2.11</title>
             <sparkle:version>2612200330</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612200330</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -325,6 +400,8 @@
         <item>
             <title>Version 4.2.10</title>
             <sparkle:version>2612190314</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612190314</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -346,6 +423,8 @@
         <item>
             <title>Version 4.2.9</title>
             <sparkle:version>2612182006</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612182006</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -368,6 +447,8 @@
         <item>
             <title>Version 4.2.8</title>
             <sparkle:version>2612180757</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612180757</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -391,6 +472,8 @@
         <item>
             <title>Version 4.2.7</title>
             <sparkle:version>2612171441</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612171441</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -414,6 +497,8 @@
         <item>
             <title>Version 4.2.6</title>
             <sparkle:version>2612170723</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612170723</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -450,6 +535,8 @@
         <item>
             <title>Version 4.2.5</title>
             <sparkle:version>2612162210</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612162210</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -479,6 +566,8 @@
         <item>
             <title>Version 4.2.4</title>
             <sparkle:version>2612161838</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612161838</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -504,6 +593,8 @@
         <item>
             <title>Version 4.2.3</title>
             <sparkle:version>2612151913</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612151913</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -526,6 +617,8 @@
         <item>
             <title>Version 4.2.2</title>
             <sparkle:version>2612141148</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612141148</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -548,6 +641,8 @@
         <item>
             <title>Version 4.2.1</title>
             <sparkle:version>2612132111</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612132111</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -570,6 +665,8 @@
         <item>
             <title>Version 4.2.0</title>
             <sparkle:version>2612131735</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612131735</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -613,6 +710,8 @@
         <item>
             <title>Version 4.1.6</title>
             <sparkle:version>2612120414</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612120414</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.1.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -636,6 +735,8 @@
         <item>
             <title>Version 4.1.5</title>
             <sparkle:version>2612110504</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612110504</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.1.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -659,6 +760,8 @@
         <item>
             <title>Version 4.1.4</title>
             <sparkle:version>2612091810</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612091810</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.1.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -681,6 +784,8 @@
         <item>
             <title>Version 4.1.3</title>
             <sparkle:version>2612091715</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612091715</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -707,6 +812,8 @@
         <item>
             <title>Version 4.1.2</title>
             <sparkle:version>2612090659</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612090659</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -748,6 +855,8 @@
         <item>
             <title>Version 4.1.1</title>
             <sparkle:version>2612070955</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612070955</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -774,6 +883,8 @@
         <item>
             <title>Version 4.1.0</title>
             <sparkle:version>2612052109</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2612052109</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -818,6 +929,8 @@
         <item>
             <title>Version 4.0.1</title>
             <sparkle:version>2611300844</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2611300844</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -844,6 +957,8 @@
         <item>
             <title>Version 4.0.0</title>
             <sparkle:version>2611281429</sparkle:version>
+            <sparkle:minimumAutoupdateVersion>2612052109</sparkle:minimumAutoupdateVersion>
+            <sparkle:ignoreSkippedUpgradesBelowVersion>2611281429</sparkle:ignoreSkippedUpgradesBelowVersion>
             <sparkle:shortVersionString>4.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
