@@ -124,6 +124,8 @@ Remio 4.3 is the current release of every Remio app - iPhone, iPad, Mac, Windows
 
 | Feature | What you get |
 |---|---|
+| 🎙️ **Calls on a Windows PC, through your device's microphone** | With Remio Host 4.3.3, Teams, Zoom, Meet and other apps on a Windows 10 or 11 PC hear you through your iPhone, iPad, Android device, Mac or PC. Turn the microphone on in a session and choose Remio Microphone in the app (Remio Pro). |
+| 🔊 **Sound from a PC without speakers** | A mini PC, a server or a PC whose monitor has no speakers now plays its sound to your device. Nothing to set up. |
 | 📶 **A steady picture on networks that lose data** | On hotel Wi-Fi or a busy network far from home, the picture keeps moving instead of stopping again and again. On Mac, Windows and Linux. |
 | 🎮 **Steam games in Apps on a Mac** | The Steam games installed on your Mac are listed below your apps, the ones you played last first. Tap one to start it. |
 | 🎨 **Your iPad as a drawing tablet for Linux** | Draw on a Linux computer with your iPad and Apple Pencil while you look at the computer's own screens. |
@@ -154,8 +156,8 @@ Earlier: Apple Pencil and S Pen as a real pen, your iPad or Android device as a 
 | 📺 **On your TV** | Apple TV, Android TV and Google TV show your computer with picture and sound · the TV remote is the mouse · a game controller, keyboard or mouse works on the computer |
 | 🥽 **Apple Vision Pro** | Your computer in a window - move it where you like and drag a corner to resize · the Remio space puts every open display around you, in an arrangement made for the work |
 | 📱 **Built for iPhone Duo** | Fold it halfway and it's a mini laptop - your computer on top, the keyboard below the hinge |
-| 🔊 **Sound & clipboard** | Your computer's audio in sync with the picture · 5.1 and 7.1 from a Mac or Linux computer · copy on one device, paste on the other - pictures too |
-| 🎙️ **Your device as the computer's mic and camera** | Remio Microphone and Remio Camera in every app on a Mac or Linux computer, Remio Camera on a Windows 11 PC - Zoom, Meet, Teams and FaceTime hear and see you through your iPhone, iPad, Android device or Mac (Remio Pro) |
+| 🔊 **Sound & clipboard** | Your computer's audio in sync with the picture · also from a Windows PC without speakers · 5.1 and 7.1 from a Mac or Linux computer · copy on one device, paste on the other - pictures too |
+| 🎙️ **Your device as the computer's mic and camera** | Remio Microphone and Remio Camera in every app on a Mac, Windows 11 PC or Linux computer, Remio Microphone on a Windows 10 PC - Zoom, Meet, Teams and FaceTime hear and see you through your iPhone, iPad, Android device, Mac or PC (Remio Pro) |
 | 📁 **Files** | Drop photos and files onto your computer's picture, or send them from Files on the controls - free on a direct connection · with Remio Pro, also over the relay and from your computer to your device |
 | 🌈 **HDR & 4:4:4** | HDR from a Mac with Apple silicon, a Windows PC or a Linux computer to devices with an HDR screen · true 4:4:4 color for razor-sharp text on Mac, Windows, iPhone and iPad · your Mac's original colors |
 | 🙈 **Privacy at the desk** | Unlock your computer with Face ID or Touch ID - the password stays on the computer · Blank or lock the computer's screen while you work · Lock Remio with Face ID, Touch ID, your fingerprint or Windows Hello · View only · Picture in Picture · your session on the Lock Screen and in the Dynamic Island |
