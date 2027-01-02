@@ -29,7 +29,7 @@
 | 조작할 컴퓨터(Remio Host 설치) | 조작하는 기기(Remio 설치) |
 |---|---|
 | macOS 15 이상(Apple 실리콘) | iPhone / iPad: iOS / iPadOS 18 이상 |
-| Windows 10(1809) 이상(x64) | Mac: macOS 15 이상 |
+| Windows 10(1809) 이상(x64) | Mac: macOS 15 이상(Apple 실리콘) |
 | Linux: Ubuntu 22.04+, Debian 12+, Fedora 36+, Arch 등(X11 또는 Wayland, x86_64) | Apple TV: tvOS 18 이상 / Apple Vision Pro: visionOS 26 이상 |
 | Raspberry Pi OS Bookworm 이상 | Android, Android TV, Google TV: Android 12 이상 |
 | FreeBSD 14(amd64) / Android 14 이상 | Windows 10 / 11(x64) / Linux(x86_64 / arm64) |
