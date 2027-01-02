@@ -184,7 +184,7 @@ Earlier: Apple Pencil and S Pen as a real pen, your iPad or Android device as a 
 | Platform | Get it | Runs on |
 |---|---|---|
 | 📱 **iPhone & iPad** | [App Store](https://apps.apple.com/app/remio-remote-desktop/id6759306575) | iOS / iPadOS 18 or later |
-| 💻 **Mac** | [Mac App Store](https://apps.apple.com/app/remio-remote-desktop/id6759306575) | macOS 15 or later |
+| 💻 **Mac** | [Mac App Store](https://apps.apple.com/app/remio-remote-desktop/id6759306575) | macOS 15 or later · Apple silicon |
 | 📺 **Apple TV** | [App Store on Apple TV](https://apps.apple.com/app/remio-remote-desktop/id6759306575) | tvOS 18 or later |
 | 🥽 **Apple Vision Pro** | [App Store](https://apps.apple.com/app/remio-remote-desktop/id6759306575) | visionOS 26 or later |
 | 🤖 **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.remio.client) | Android 12 or later · phones, tablets and Chromebooks |
