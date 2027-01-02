@@ -9,6 +9,28 @@
         <language>en</language>
 
         <item>
+            <title>Version 4.3.4</title>
+            <sparkle:version>4.3.4</sparkle:version>
+            <sparkle:shortVersionString>4.3.4</sparkle:shortVersionString>
+            <pubDate>Sat, 02 Jan 2027 08:39:20 +0000</pubDate>
+            <description><![CDATA[
+                <style>:root{color-scheme:light dark}body{font-family:'Segoe UI',sans-serif;font-size:14px}</style>
+                <h2>Remio Host 4.3.4</h2>
+                <p>Quick taps count once each, File Explorer shows its names at your device's size, and an update that is cut off no longer leaves a PC without Remio Host</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/remioapp/releases/releases/download/v4.3.4-win/Remio-Host-Windows-x64-Setup.exe"
+                sparkle:version="4.3.4"
+                sparkle:shortVersionString="4.3.4"
+                sparkle:os="windows"
+                sparkle:installerArguments="/SILENT /SP- /NOICONS /FORCECLOSEAPPLICATIONS"
+                sparkle:edSignature="jOjaLqmKrtgUbCR0Y7dXo6s440gzyOIxTrnW04AEohuOE8mMTttvoq04xhV0vJekYxOsJPj6w19XzFLnBOqYAQ=="
+                length="36681152"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <item>
             <title>Version 4.3.3</title>
             <sparkle:version>4.3.3</sparkle:version>
             <sparkle:shortVersionString>4.3.3</sparkle:shortVersionString>
