@@ -29,7 +29,7 @@
 | 被控制的电脑（安装 Remio Host） | 用来控制的设备（安装 Remio） |
 |---|---|
 | macOS 15 或更高版本（Apple 芯片） | iPhone / iPad：iOS / iPadOS 18 或更高版本 |
-| Windows 10（1809）或更高版本（x64） | Mac：macOS 15 或更高版本 |
+| Windows 10（1809）或更高版本（x64） | Mac：macOS 15 或更高版本（Apple 芯片） |
 | Linux：Ubuntu 22.04+、Debian 12+、Fedora 36+、Arch 等（X11 或 Wayland，x86_64） | Apple TV：tvOS 18 或更高版本；Apple Vision Pro：visionOS 26 或更高版本 |
 | Raspberry Pi OS Bookworm 或更新版本 | Android、Android TV、Google TV：Android 12 或更高版本 |
 | FreeBSD 14（amd64）；Android 14 或更高版本 | Windows 10 / 11（x64）；Linux（x86_64 / arm64） |
