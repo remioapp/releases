@@ -204,6 +204,8 @@ Apps from the App Store, Google Play and the Microsoft Store update themselves. 
 
 No account. No port forwarding. No settings to learn first.
 
+**Mac on macOS 27.3 showing its screen but ignoring clicks?** [Here is the permission to turn on](docs/macos-27-3-remote-control-permission.md).
+
 ## 🔒 Private by design
 
 - **Encrypted end to end** - video, audio, input, clipboard and files. Even the relay only sees ciphertext.
