@@ -29,7 +29,7 @@
 | 操作されるコンピューター（Remio Hostを入れる） | 操作する端末（Remioを入れる） |
 |---|---|
 | macOS 15以降（Appleシリコン） | iPhone / iPad：iOS / iPadOS 18以降 |
-| Windows 10（1809）以降（x64） | Mac：macOS 15以降 |
+| Windows 10（1809）以降（x64） | Mac：macOS 15以降（Appleシリコン） |
 | Linux：Ubuntu 22.04以降、Debian 12以降、Fedora 36以降、Archなど（X11またはWayland、x86_64） | Apple TV：tvOS 18以降／Apple Vision Pro：visionOS 26以降 |
 | Raspberry Pi OS Bookworm以降 | Android、Android TV、Google TV：Android 12以降 |
 | FreeBSD 14（amd64）／Android 14以降 | Windows 10 / 11（x64）／Linux（x86_64 / arm64） |
