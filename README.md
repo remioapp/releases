@@ -13,6 +13,8 @@
   <b>Remio</b> (Remio Remote Desktop, <a href="https://remio.net">remio.net</a>) is a free remote desktop app that lets you control your Mac, Windows PC or Linux computer from an iPhone, iPad, Android phone or tablet, Mac, Windows PC, Linux PC, Apple TV, Android TV or Apple Vision Pro - at home or over the internet. This repository holds the official installers.
 </p>
 
+<p align="center"><b>English</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
+
 <p align="center">
   <a href="https://apps.apple.com/app/remio-remote-desktop/id6759306575"><img src="https://img.shields.io/badge/App_Store-iPhone_·_iPad_·_Mac_·_TV_·_Vision_Pro-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="Download on the App Store"></a>
   <a href="https://play.google.com/store/apps/details?id=com.remio.client"><img src="https://img.shields.io/badge/Google_Play-Android_·_Android_TV-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
