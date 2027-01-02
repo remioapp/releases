@@ -112,12 +112,12 @@ Remio 4.3 is the current release of every Remio app - iPhone, iPad, Mac, Windows
 | 🎨 **Your Mac's original colors** | See your Mac's own colors with no conversion, for photo and video work. On iPhone, iPad, Android, Apple TV and Apple Vision Pro. |
 | 🔍 **Find a computer by name** | Use the magnifier on Home, or press ⌘F on a Mac. |
 | ⌨️ **⌘ as the Windows key** | With a keyboard on your iPad, Mac or Apple Vision Pro and a Windows PC, one switch makes ⌘ the Windows key: ⌘D shows the desktop, and ⌘ alone opens Start. |
-| 📶 **Quicker on hotel Wi-Fi** | Taps and keys get through sooner on busy networks, and a second display reaches your computer directly on more of them. On iPhone, iPad and Mac, Remio goes straight through a VPN you run yourself, like WireGuard. |
+| 📶 **Quicker on hotel Wi-Fi** | Taps and keys get through sooner on busy networks, and a second display reaches your computer directly on more of them. On iPhone, iPad, Mac and Apple TV, Remio goes straight through a VPN you run yourself, like WireGuard. |
 | 👆 **On iPhone and iPad** | Drag with one finger in Direct Touch and scroll with two. Keep a floating button over the picture for the keyboard, the next screen or a shortcut. Hide the Controls button, and let Auto-Correction fix common typos. |
 | 💻 **On Mac** | Picture in Picture keeps your computer's screen in a small window over your other apps, and Pin on top keeps a session in front of your other windows. |
 | 🪟 **On Windows** | 5.1 and 7.1 sound from a Mac or Linux computer, and a keyboard that opens by itself when you tap a text field on a touch screen. Remio Pro adds a full laptop keyboard, Split Keyboard and an on-screen gamepad. |
 | 🤖 **On Android** | On a Chromebook or an Android laptop, size Remio's windows freely, go full screen and use keyboard shortcuts. With Remio Pro, USB accessories plugged into your phone or tablet work on the computer you control (not on a Chromebook). |
-| 📺 **On Apple TV** | Buttons of your own on the session bar, made and pressed with just the remote: six are free, Remio Pro has no limit. Remio Pro also adds ready-made screen layouts, every screen of a computer in one picture, and mouse lock for first-person games with a Bluetooth mouse. |
+| 📺 **On Apple TV** | Your computers above your apps: keep Remio in the top row of the Home Screen, move to it, and pick a computer to go straight to it. Hold the click on a button of the session bar to take it off. Buttons of your own on the session bar, made and pressed with just the remote: six are free, Remio Pro has no limit. Remio Pro also adds ready-made screen layouts, every screen of a computer in one picture, and mouse lock for first-person games with a Bluetooth mouse. |
 | 🥽 **On Apple Vision Pro** | Small text and icons are easier to read in a bright room, the controls stay clear over a white page, and Remio connects again on its own when Remio Host restarts on the computer. |
 
 ### 🖥️ In Remio Host
