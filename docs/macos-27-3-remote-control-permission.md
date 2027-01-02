@@ -33,4 +33,4 @@ Seeing the screen is a separate permission, **Screen & System Audio Recording**.
 
 Remio is our app. Update Remio Host, open **Permissions** in its sidebar and click **Grant** next to "Mouse & keyboard control". The button opens the right page for your version of macOS, and the steps to follow are shown right there in Remio Host.
 
-More help: [Remio troubleshooting](https://remio.net/docs/troubleshooting).
+More help: [Remio troubleshooting](https://remio.net/docs/troubleshooting) · [Download Remio Host](https://remio.net/download?ct=github-global-macos-27-3).
