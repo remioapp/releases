@@ -19,7 +19,7 @@ These apply to any remote-control app. Do them on the Mac you want to control.
 5. Read Apple's red warning. If you trust the app, click **OK** on each item, then **Allow System & App Protection Override**, and enter your Mac password.
 6. If clicks still do nothing, quit the app and open it again.
 
-Seeing the screen is a separate permission, **Screen & System Audio Recording**.
+Seeing the screen is a separate permission: **Screen & System Audio Recording**, or **Remote Desktop** for the apps macOS lists there, such as Remio Host.
 
 ## Older versions of macOS
 
